@@ -1,0 +1,142 @@
+{
+  "generatedAt": "2026-02-27T04:25:20.503Z",
+  "startScene": "F1_MAP_A_S0_0",
+  "sceneCount": 37,
+  "transitionHintCount": 157,
+  "unresolvedTransitionCount": 0,
+  "creationOrder": [
+    "F1_MAP_A_S0_0",
+    "F1_MAP_A_S1_0",
+    "F1_MAP_A_S0_1",
+    "F2_MAP_A_S0_0",
+    "F1_MAP_A_S1_1",
+    "F2_MAP_A_S1_0",
+    "F2_MAP_A_S0_1",
+    "F2_MAP_B_S0_0",
+    "F3_MAP_A_S1_0",
+    "F2_MAP_A_S1_1",
+    "F2_MAP_B_S1_0",
+    "F3_MAP_A_S0_0",
+    "F3_MAP_A_S1_1",
+    "F3_MAP_A_S0_1",
+    "F4_MAP_A_S1_1",
+    "F4_MAP_A_S0_1",
+    "F4_MAP_A_S1_0",
+    "F4_MAP_A_S0_0",
+    "F5_MAP_A_S0_1",
+    "F5_MAP_A_S1_1",
+    "F5_MAP_A_S0_0",
+    "F5_MAP_B_S0_0",
+    "F5_MAP_A_S1_0",
+    "F5_MAP_B_S1_0",
+    "F6_MAP_A_S0_0",
+    "F6_MAP_A_S1_0",
+    "F6_MAP_A_S0_1",
+    "F6_MAP_B_S0_0",
+    "F6_MAP_A_S1_1",
+    "F7_MAP_A_S0_1",
+    "F7_MAP_A_S1_1",
+    "F7_MAP_A_S0_0",
+    "F7_MAP_A_S1_0",
+    "F8_MAP_A_S0_0",
+    "F8_MAP_A_S1_0",
+    "F8_MAP_A_S0_1",
+    "F8_MAP_A_S1_1"
+  ],
+  "batches": [
+    {
+      "name": "Floor 1",
+      "scenes": [
+        "F1_MAP_A_S0_0",
+        "F1_MAP_A_S1_0",
+        "F1_MAP_A_S0_1",
+        "F1_MAP_A_S1_1"
+      ],
+      "count": 4
+    },
+    {
+      "name": "Floor 2",
+      "scenes": [
+        "F2_MAP_A_S0_0",
+        "F2_MAP_A_S1_0",
+        "F2_MAP_A_S0_1",
+        "F2_MAP_B_S0_0",
+        "F2_MAP_A_S1_1",
+        "F2_MAP_B_S1_0"
+      ],
+      "count": 6
+    },
+    {
+      "name": "Floor 3",
+      "scenes": [
+        "F3_MAP_A_S1_0",
+        "F3_MAP_A_S0_0",
+        "F3_MAP_A_S1_1",
+        "F3_MAP_A_S0_1"
+      ],
+      "count": 4
+    },
+    {
+      "name": "Floor 4",
+      "scenes": [
+        "F4_MAP_A_S1_1",
+        "F4_MAP_A_S0_1",
+        "F4_MAP_A_S1_0",
+        "F4_MAP_A_S0_0"
+      ],
+      "count": 4
+    },
+    {
+      "name": "Floor 5",
+      "scenes": [
+        "F5_MAP_A_S0_1",
+        "F5_MAP_A_S1_1",
+        "F5_MAP_A_S0_0",
+        "F5_MAP_B_S0_0",
+        "F5_MAP_A_S1_0",
+        "F5_MAP_B_S1_0"
+      ],
+      "count": 6
+    },
+    {
+      "name": "Floor 6",
+      "scenes": [
+        "F6_MAP_A_S0_0",
+        "F6_MAP_A_S1_0",
+        "F6_MAP_A_S0_1",
+        "F6_MAP_B_S0_0",
+        "F6_MAP_A_S1_1"
+      ],
+      "count": 5
+    },
+    {
+      "name": "Floor 7",
+      "scenes": [
+        "F7_MAP_A_S0_1",
+        "F7_MAP_A_S1_1",
+        "F7_MAP_A_S0_0",
+        "F7_MAP_A_S1_0"
+      ],
+      "count": 4
+    },
+    {
+      "name": "Floor 8",
+      "scenes": [
+        "F8_MAP_A_S0_0",
+        "F8_MAP_A_S1_0",
+        "F8_MAP_A_S0_1",
+        "F8_MAP_A_S1_1"
+      ],
+      "count": 4
+    }
+  ],
+  "qualityChecklist": [
+    "Every screen scene created with 20x18 dimensions",
+    "Collision CSV applied for each scene",
+    "All EDGE transitions created",
+    "All EXIT transitions created (including cross-floor)",
+    "All object actors placed at local coords",
+    "Callback scripts ported for chest/lever/sconce/npc actions",
+    "Start scene set to F1_MAP_A_S0_0 equivalent"
+  ]
+}

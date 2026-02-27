@@ -1,0 +1,27 @@
+{
+  "_resourceType": "trigger",
+  "_index": 6,
+  "id": "5c130f1e-4abd-4654-95c6-e5dd0a6bcf0d",
+  "symbol": "trigger_exit_15_9_f4_map_a_s1_1",
+  "prefabId": "",
+  "name": "EXIT_15_9_F4_MAP_A_S1_1",
+  "x": 15,
+  "y": 9,
+  "width": 1,
+  "height": 1,
+  "prefabScriptOverrides": {},
+  "script": [
+    {
+      "id": "b0f1f130-cb95-4660-85a4-f1a13863327c",
+      "command": "EVENT_SWITCH_SCENE",
+      "args": {
+        "sceneId": "182f6c2d-9f54-442d-9be0-20874494f307",
+        "x": 1,
+        "y": 9,
+        "direction": "down",
+        "fadeSpeed": "2"
+      }
+    }
+  ],
+  "leaveScript": []
+}

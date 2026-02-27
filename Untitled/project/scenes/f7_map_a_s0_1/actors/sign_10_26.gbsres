@@ -1,0 +1,35 @@
+{
+  "_resourceType": "actor",
+  "_index": 0,
+  "id": "e49adee9-be60-4f6d-a1a2-175f1661eb0b",
+  "symbol": "actor_sign_10_26",
+  "prefabId": "",
+  "name": "SIGN_10_26",
+  "x": 10,
+  "y": 8,
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "11b5452b-187c-43a3-afb1-a1f4f74ffda2",
+  "paletteId": "",
+  "direction": "down",
+  "moveSpeed": 1,
+  "animSpeed": 15,
+  "isPinned": false,
+  "persistent": false,
+  "collisionGroup": "",
+  "prefabScriptOverrides": {},
+  "script": [
+    {
+      "id": "0c598835-84d2-4a3a-8b63-3cbf0d98e6e9",
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": "str_floor7_riddle"
+      }
+    }
+  ],
+  "startScript": [],
+  "updateScript": [],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": []
+}

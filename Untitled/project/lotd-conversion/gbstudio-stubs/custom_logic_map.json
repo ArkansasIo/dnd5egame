@@ -1,0 +1,18 @@
+{
+  "source": "src/floor*.c callbacks requiring hand port",
+  "callbacks": [
+    "chest_add_magic_key",
+    "chest_add_torch",
+    "floor7_chest_on_open",
+    "on_lever_pull",
+    "on_lever_pulled",
+    "on_lit",
+    "on_npc_action",
+    "on_pull",
+    "on_pulled"
+  ],
+  "notes": [
+    "Any callback using start_battle(), set_tile_at(), open_door(), toggle_door(), map_textbox_with_action() needs custom event chains.",
+    "Battle generation in C cannot be 1:1 in vanilla GB Studio; represent as scene transitions to battle scenes or plugin events."
+  ]
+}

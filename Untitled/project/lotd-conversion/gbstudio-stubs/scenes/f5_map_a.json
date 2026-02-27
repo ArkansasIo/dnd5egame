@@ -1,0 +1,1742 @@
+{
+  "id": "F5_MAP_A",
+  "name": "Floor 5 MAP_A",
+  "floor": 5,
+  "mapId": "MAP_A",
+  "sourceTilemap": "res/maps/floor5.tilemap",
+  "width": 32,
+  "height": 32,
+  "defaultStart": {
+    "x": 12,
+    "y": 30
+  },
+  "collisions": [
+    [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    [
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    [
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    [
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1
+    ],
+    [
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1
+    ],
+    [
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1
+    ],
+    [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1
+    ],
+    [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    [
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    [
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    [
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1
+    ],
+    [
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1
+    ],
+    [
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    [
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    [
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    [
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    [
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    [
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1
+    ],
+    [
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  ],
+  "actors": [
+    {
+      "type": "CHEST",
+      "id": "CHEST_1",
+      "x": 23,
+      "y": 11,
+      "script": [
+        {
+          "cmd": "IF_VARIABLE_FALSE",
+          "variable": "chest_open_f5_chest_1"
+        },
+        {
+          "cmd": "SET_VARIABLE_TRUE",
+          "variable": "chest_open_f5_chest_1"
+        },
+        {
+          "cmd": "TODO_ITEM_GRANT",
+          "itemSource": "chest_item_1remedy",
+          "note": "Grant item(s) using inventory variable model"
+        },
+        {
+          "cmd": "TEXT",
+          "textRef": "str_chest_item_1remedy"
+        },
+        {
+          "cmd": "END_IF"
+        }
+      ]
+    },
+    {
+      "type": "CHEST",
+      "id": "CHEST_2",
+      "x": 21,
+      "y": 18,
+      "script": [
+        {
+          "cmd": "IF_VARIABLE_FALSE",
+          "variable": "chest_open_f5_chest_2"
+        },
+        {
+          "cmd": "SET_VARIABLE_TRUE",
+          "variable": "chest_open_f5_chest_2"
+        },
+        {
+          "cmd": "TODO_ITEM_GRANT",
+          "itemSource": "chest_item_3potions",
+          "note": "Grant item(s) using inventory variable model"
+        },
+        {
+          "cmd": "TEXT",
+          "textRef": "str_chest_item_3potions"
+        },
+        {
+          "cmd": "END_IF"
+        }
+      ]
+    },
+    {
+      "type": "CHEST",
+      "id": "CHEST_3",
+      "x": 6,
+      "y": 16,
+      "script": [
+        {
+          "cmd": "IF_VARIABLE_FALSE",
+          "variable": "chest_open_f5_chest_3"
+        },
+        {
+          "cmd": "SET_VARIABLE_TRUE",
+          "variable": "chest_open_f5_chest_3"
+        },
+        {
+          "cmd": "TODO_CALLBACK",
+          "callback": "chest_add_magic_key",
+          "note": "Implement callback with equivalent GB Studio custom events"
+        },
+        {
+          "cmd": "TEXT",
+          "text": "Chest opened."
+        },
+        {
+          "cmd": "END_IF"
+        }
+      ]
+    },
+    {
+      "type": "CHEST",
+      "id": "CHEST_4",
+      "x": 6,
+      "y": 30,
+      "script": [
+        {
+          "cmd": "IF_VARIABLE_FALSE",
+          "variable": "chest_open_f5_chest_4"
+        },
+        {
+          "cmd": "SET_VARIABLE_TRUE",
+          "variable": "chest_open_f5_chest_4"
+        },
+        {
+          "cmd": "TODO_CALLBACK",
+          "callback": "chest_add_magic_key",
+          "note": "Implement callback with equivalent GB Studio custom events"
+        },
+        {
+          "cmd": "TEXT",
+          "text": "Chest opened."
+        },
+        {
+          "cmd": "END_IF"
+        }
+      ]
+    },
+    {
+      "type": "SIGN",
+      "id": "SIGN_12_27",
+      "x": 12,
+      "y": 27,
+      "direction": "UP",
+      "script": [
+        {
+          "cmd": "TEXT",
+          "textRef": "str_floor5_demands"
+        }
+      ]
+    },
+    {
+      "type": "SIGN",
+      "id": "SIGN_20_29",
+      "x": 20,
+      "y": 29,
+      "direction": "UP",
+      "script": [
+        {
+          "cmd": "TEXT",
+          "textRef": "str_floor5_secrets"
+        }
+      ]
+    },
+    {
+      "type": "LEVER",
+      "id": "LEVER_1",
+      "x": 10,
+      "y": 12,
+      "script": [
+        {
+          "cmd": "TOGGLE_VARIABLE",
+          "variable": "lever_on_f5_lever_1"
+        },
+        {
+          "cmd": "TODO_CALLBACK",
+          "callback": "on_lever_pulled",
+          "note": "Apply linked door/sconce changes"
+        }
+      ]
+    },
+    {
+      "type": "LEVER",
+      "id": "LEVER_2",
+      "x": 2,
+      "y": 3,
+      "script": [
+        {
+          "cmd": "TOGGLE_VARIABLE",
+          "variable": "lever_on_f5_lever_2"
+        },
+        {
+          "cmd": "TODO_CALLBACK",
+          "callback": "on_lever_pulled",
+          "note": "Apply linked door/sconce changes"
+        }
+      ]
+    },
+    {
+      "type": "LEVER",
+      "id": "LEVER_3",
+      "x": 27,
+      "y": 20,
+      "script": [
+        {
+          "cmd": "TOGGLE_VARIABLE",
+          "variable": "lever_on_f5_lever_3"
+        },
+        {
+          "cmd": "TODO_CALLBACK",
+          "callback": "on_lever_pulled",
+          "note": "Apply linked door/sconce changes"
+        }
+      ]
+    },
+    {
+      "type": "DOOR",
+      "id": "DOOR_2",
+      "x": 2,
+      "y": 9,
+      "script": [
+        {
+          "cmd": "TODO_DOOR_INTERACT",
+          "doorType": "DOOR_STAIRS_DOWN",
+          "magicKeyUnlock": false,
+          "note": "Use trigger/interaction checks and variables for door state"
+        }
+      ]
+    },
+    {
+      "type": "DOOR",
+      "id": "DOOR_3",
+      "x": 3,
+      "y": 18,
+      "script": [
+        {
+          "cmd": "TODO_DOOR_INTERACT",
+          "doorType": "DOOR_STAIRS_DOWN",
+          "magicKeyUnlock": false,
+          "note": "Use trigger/interaction checks and variables for door state"
+        }
+      ]
+    },
+    {
+      "type": "SCONCE",
+      "id": "SCONCE_1",
+      "x": 10,
+      "y": 10,
+      "startsLit": false,
+      "script": [
+        {
+          "cmd": "SET_VARIABLE_TRUE",
+          "variable": "sconce_lit_f5_sconce_1_10_10",
+          "when": "ON_LIGHT"
+        },
+        {
+          "cmd": "TODO_CALLBACK",
+          "callback": null,
+          "note": "Handle special on_lit puzzle logic"
+        }
+      ]
+    },
+    {
+      "type": "SCONCE",
+      "id": "SCONCE_2",
+      "x": 2,
+      "y": 1,
+      "startsLit": false,
+      "script": [
+        {
+          "cmd": "SET_VARIABLE_TRUE",
+          "variable": "sconce_lit_f5_sconce_2_2_1",
+          "when": "ON_LIGHT"
+        },
+        {
+          "cmd": "TODO_CALLBACK",
+          "callback": null,
+          "note": "Handle special on_lit puzzle logic"
+        }
+      ]
+    },
+    {
+      "type": "SCONCE",
+      "id": "SCONCE_3",
+      "x": 27,
+      "y": 18,
+      "startsLit": false,
+      "script": [
+        {
+          "cmd": "SET_VARIABLE_TRUE",
+          "variable": "sconce_lit_f5_sconce_3_27_18",
+          "when": "ON_LIGHT"
+        },
+        {
+          "cmd": "TODO_CALLBACK",
+          "callback": null,
+          "note": "Handle special on_lit puzzle logic"
+        }
+      ]
+    },
+    {
+      "type": "SCONCE",
+      "id": "SCONCE_4",
+      "x": 3,
+      "y": 9,
+      "flameColor": "FLAME_NONE",
+      "startsLit": false,
+      "script": [
+        {
+          "cmd": "SET_VARIABLE_TRUE",
+          "variable": "sconce_lit_f5_sconce_4_3_9",
+          "when": "ON_LIGHT"
+        },
+        {
+          "cmd": "TODO_CALLBACK",
+          "callback": "on_lit",
+          "note": "Handle special on_lit puzzle logic"
+        }
+      ]
+    },
+    {
+      "type": "SCONCE",
+      "id": "SCONCE_5",
+      "x": 13,
+      "y": 12,
+      "startsLit": false,
+      "script": [
+        {
+          "cmd": "SET_VARIABLE_TRUE",
+          "variable": "sconce_lit_f5_sconce_5_13_12",
+          "when": "ON_LIGHT"
+        },
+        {
+          "cmd": "TODO_CALLBACK",
+          "callback": null,
+          "note": "Handle special on_lit puzzle logic"
+        }
+      ]
+    },
+    {
+      "type": "SCONCE",
+      "id": "SCONCE_6",
+      "x": 7,
+      "y": 11,
+      "startsLit": false,
+      "script": [
+        {
+          "cmd": "SET_VARIABLE_TRUE",
+          "variable": "sconce_lit_f5_sconce_6_7_11",
+          "when": "ON_LIGHT"
+        },
+        {
+          "cmd": "TODO_CALLBACK",
+          "callback": null,
+          "note": "Handle special on_lit puzzle logic"
+        }
+      ]
+    },
+    {
+      "type": "SCONCE",
+      "id": "SCONCE_7",
+      "x": 22,
+      "y": 7,
+      "startsLit": false,
+      "script": [
+        {
+          "cmd": "SET_VARIABLE_TRUE",
+          "variable": "sconce_lit_f5_sconce_7_22_7",
+          "when": "ON_LIGHT"
+        },
+        {
+          "cmd": "TODO_CALLBACK",
+          "callback": null,
+          "note": "Handle special on_lit puzzle logic"
+        }
+      ]
+    },
+    {
+      "type": "SCONCE",
+      "id": "SCONCE_8",
+      "x": 30,
+      "y": 7,
+      "startsLit": false,
+      "script": [
+        {
+          "cmd": "SET_VARIABLE_TRUE",
+          "variable": "sconce_lit_f5_sconce_8_30_7",
+          "when": "ON_LIGHT"
+        },
+        {
+          "cmd": "TODO_CALLBACK",
+          "callback": null,
+          "note": "Handle special on_lit puzzle logic"
+        }
+      ]
+    },
+    {
+      "type": "SCONCE",
+      "id": "SCONCE_STATIC",
+      "x": 11,
+      "y": 26,
+      "flameColor": "FLAME_RED",
+      "startsLit": true,
+      "script": [
+        {
+          "cmd": "SET_VARIABLE_TRUE",
+          "variable": "sconce_lit_f5_sconce_static_11_26",
+          "when": "ON_LIGHT"
+        },
+        {
+          "cmd": "TODO_CALLBACK",
+          "callback": null,
+          "note": "Handle special on_lit puzzle logic"
+        }
+      ]
+    },
+    {
+      "type": "SCONCE",
+      "id": "SCONCE_STATIC",
+      "x": 12,
+      "y": 26,
+      "flameColor": "FLAME_GREEN",
+      "startsLit": true,
+      "script": [
+        {
+          "cmd": "SET_VARIABLE_TRUE",
+          "variable": "sconce_lit_f5_sconce_static_12_26",
+          "when": "ON_LIGHT"
+        },
+        {
+          "cmd": "TODO_CALLBACK",
+          "callback": null,
+          "note": "Handle special on_lit puzzle logic"
+        }
+      ]
+    },
+    {
+      "type": "SCONCE",
+      "id": "SCONCE_STATIC",
+      "x": 13,
+      "y": 26,
+      "flameColor": "FLAME_BLUE",
+      "startsLit": true,
+      "script": [
+        {
+          "cmd": "SET_VARIABLE_TRUE",
+          "variable": "sconce_lit_f5_sconce_static_13_26",
+          "when": "ON_LIGHT"
+        },
+        {
+          "cmd": "TODO_CALLBACK",
+          "callback": null,
+          "note": "Handle special on_lit puzzle logic"
+        }
+      ]
+    },
+    {
+      "type": "SCONCE",
+      "id": "SCONCE_STATIC",
+      "x": 5,
+      "y": 1,
+      "flameColor": "FLAME_RED",
+      "startsLit": true,
+      "script": [
+        {
+          "cmd": "SET_VARIABLE_TRUE",
+          "variable": "sconce_lit_f5_sconce_static_5_1",
+          "when": "ON_LIGHT"
+        },
+        {
+          "cmd": "TODO_CALLBACK",
+          "callback": null,
+          "note": "Handle special on_lit puzzle logic"
+        }
+      ]
+    },
+    {
+      "type": "SCONCE",
+      "id": "SCONCE_STATIC",
+      "x": 14,
+      "y": 17,
+      "flameColor": "FLAME_RED",
+      "startsLit": true,
+      "script": [
+        {
+          "cmd": "SET_VARIABLE_TRUE",
+          "variable": "sconce_lit_f5_sconce_static_14_17",
+          "when": "ON_LIGHT"
+        },
+        {
+          "cmd": "TODO_CALLBACK",
+          "callback": null,
+          "note": "Handle special on_lit puzzle logic"
+        }
+      ]
+    },
+    {
+      "type": "SCONCE",
+      "id": "SCONCE_STATIC",
+      "x": 8,
+      "y": 27,
+      "flameColor": "FLAME_RED",
+      "startsLit": true,
+      "script": [
+        {
+          "cmd": "SET_VARIABLE_TRUE",
+          "variable": "sconce_lit_f5_sconce_static_8_27",
+          "when": "ON_LIGHT"
+        },
+        {
+          "cmd": "TODO_CALLBACK",
+          "callback": null,
+          "note": "Handle special on_lit puzzle logic"
+        }
+      ]
+    },
+    {
+      "type": "SCONCE",
+      "id": "SCONCE_STATIC",
+      "x": 16,
+      "y": 27,
+      "flameColor": "FLAME_RED",
+      "startsLit": true,
+      "script": [
+        {
+          "cmd": "SET_VARIABLE_TRUE",
+          "variable": "sconce_lit_f5_sconce_static_16_27",
+          "when": "ON_LIGHT"
+        },
+        {
+          "cmd": "TODO_CALLBACK",
+          "callback": null,
+          "note": "Handle special on_lit puzzle logic"
+        }
+      ]
+    },
+    {
+      "type": "SCONCE",
+      "id": "SCONCE_STATIC",
+      "x": 28,
+      "y": 27,
+      "flameColor": "FLAME_RED",
+      "startsLit": true,
+      "script": [
+        {
+          "cmd": "SET_VARIABLE_TRUE",
+          "variable": "sconce_lit_f5_sconce_static_28_27",
+          "when": "ON_LIGHT"
+        },
+        {
+          "cmd": "TODO_CALLBACK",
+          "callback": null,
+          "note": "Handle special on_lit puzzle logic"
+        }
+      ]
+    },
+    {
+      "type": "SCONCE",
+      "id": "SCONCE_STATIC",
+      "x": 19,
+      "y": 1,
+      "flameColor": "FLAME_RED",
+      "startsLit": true,
+      "script": [
+        {
+          "cmd": "SET_VARIABLE_TRUE",
+          "variable": "sconce_lit_f5_sconce_static_19_1",
+          "when": "ON_LIGHT"
+        },
+        {
+          "cmd": "TODO_CALLBACK",
+          "callback": null,
+          "note": "Handle special on_lit puzzle logic"
+        }
+      ]
+    },
+    {
+      "type": "SCONCE",
+      "id": "SCONCE_STATIC",
+      "x": 28,
+      "y": 11,
+      "flameColor": "FLAME_RED",
+      "startsLit": true,
+      "script": [
+        {
+          "cmd": "SET_VARIABLE_TRUE",
+          "variable": "sconce_lit_f5_sconce_static_28_11",
+          "when": "ON_LIGHT"
+        },
+        {
+          "cmd": "TODO_CALLBACK",
+          "callback": null,
+          "note": "Handle special on_lit puzzle logic"
+        }
+      ]
+    },
+    {
+      "type": "SCONCE",
+      "id": "SCONCE_STATIC",
+      "x": 4,
+      "y": 18,
+      "flameColor": "FLAME_BLUE",
+      "startsLit": true,
+      "script": [
+        {
+          "cmd": "SET_VARIABLE_TRUE",
+          "variable": "sconce_lit_f5_sconce_static_4_18",
+          "when": "ON_LIGHT"
+        },
+        {
+          "cmd": "TODO_CALLBACK",
+          "callback": null,
+          "note": "Handle special on_lit puzzle logic"
+        }
+      ]
+    }
+  ],
+  "triggers": [
+    {
+      "type": "EXIT",
+      "x": 3,
+      "y": 18,
+      "script": [
+        {
+          "cmd": "SWITCH_SCENE",
+          "toScene": "F5_MAP_B",
+          "toX": 3,
+          "toY": 5,
+          "direction": "UP",
+          "fade": "EXIT_STAIRS"
+        }
+      ]
+    },
+    {
+      "type": "EXIT",
+      "x": 26,
+      "y": 6,
+      "script": [
+        {
+          "cmd": "SWITCH_SCENE",
+          "toScene": "F5_MAP_B",
+          "toX": 11,
+          "toY": 5,
+          "direction": "UP",
+          "fade": "EXIT_STAIRS"
+        }
+      ]
+    },
+    {
+      "type": "EXIT",
+      "x": 2,
+      "y": 9,
+      "script": [
+        {
+          "cmd": "SWITCH_SCENE",
+          "toScene": "F5_MAP_B",
+          "toX": 19,
+          "toY": 5,
+          "direction": "UP",
+          "fade": "EXIT_STAIRS"
+        }
+      ]
+    }
+  ]
+}

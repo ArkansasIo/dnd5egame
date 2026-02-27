@@ -1,0 +1,42 @@
+{
+  "_resourceType": "actor",
+  "_index": 0,
+  "id": "ba7d9b57-809d-4a49-b020-aa1a2d5e2f69",
+  "symbol": "actor_chest_chest_6",
+  "prefabId": "",
+  "name": "CHEST_CHEST_6",
+  "x": 5,
+  "y": 10,
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "11b5452b-187c-43a3-afb1-a1f4f74ffda2",
+  "paletteId": "",
+  "direction": "down",
+  "moveSpeed": 1,
+  "animSpeed": 15,
+  "isPinned": false,
+  "persistent": false,
+  "collisionGroup": "",
+  "prefabScriptOverrides": {},
+  "script": [
+    {
+      "id": "37102814-f054-4dec-bef7-560cec1275d6",
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": "str_chest_item_regen_pot"
+      }
+    },
+    {
+      "id": "a8ad4cf5-0b8b-4bf8-b79c-0db97a61b5f4",
+      "command": "EVENT_COMMENT",
+      "args": {
+        "text": "TODO callback: floor7_chest_on_open"
+      }
+    }
+  ],
+  "startScript": [],
+  "updateScript": [],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": []
+}

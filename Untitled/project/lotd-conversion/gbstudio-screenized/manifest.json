@@ -1,0 +1,15 @@
+{
+  "generatedAt": "2026-02-27T04:22:43.883Z",
+  "screenCount": 37,
+  "transitionHintCount": 157,
+  "screenSize": {
+    "width": 20,
+    "height": 18
+  },
+  "files": [
+    "screens.index.json",
+    "screens/*.json",
+    "collision-csv/*.csv",
+    "transitions.hints.json"
+  ]
+}

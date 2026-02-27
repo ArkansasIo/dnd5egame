@@ -1,0 +1,73 @@
+*.sav
+*.gb
+*.gbc
+data/strings_*.c
+src/strings.h
+res/tiles/*
+src/tables.c
+.vscode/settings.json
+
+# Ignore all build files
+obj/
+*.ihx
+
+# Prerequisites
+*.d
+
+# Object files
+*.o
+*.ko
+*.obj
+*.elf
+
+# Linker output
+*.ilk
+*.map
+*.exp
+
+# Precompiled Headers
+*.gch
+*.pch
+
+# Libraries
+*.lib
+*.a
+*.la
+*.lo
+
+# Shared objects (inc. Windows DLLs)
+*.dll
+*.so
+*.so.*
+*.dylib
+
+# Executables
+*.exe
+*.out
+*.app
+*.i*86
+*.x86_64
+*.hex
+
+# Debug files
+*.dSYM/
+*.su
+*.idb
+*.pdb
+
+# Kernel Module Compile Results
+*.mod*
+*.cmd
+.tmp_versions/
+modules.order
+Module.symvers
+Mkfile.old
+dkms.conf
+
+# Node Modules (for tools)
+node_modules/
+
+# OS Trash
+.DS_Store
+
+tools/_gbstudio_src/

@@ -1,0 +1,35 @@
+{
+  "_resourceType": "actor",
+  "_index": 1,
+  "id": "c47c5723-75c7-434a-8371-39dcb51cf89d",
+  "symbol": "actor_chest_chest_5",
+  "prefabId": "",
+  "name": "CHEST_CHEST_5",
+  "x": 7,
+  "y": 4,
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "11b5452b-187c-43a3-afb1-a1f4f74ffda2",
+  "paletteId": "",
+  "direction": "down",
+  "moveSpeed": 1,
+  "animSpeed": 15,
+  "isPinned": false,
+  "persistent": false,
+  "collisionGroup": "",
+  "prefabScriptOverrides": {},
+  "script": [
+    {
+      "id": "1721b8fe-e1e4-458b-8a08-d57cda6fba44",
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": "str_chest_item_3regen"
+      }
+    }
+  ],
+  "startScript": [],
+  "updateScript": [],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": []
+}

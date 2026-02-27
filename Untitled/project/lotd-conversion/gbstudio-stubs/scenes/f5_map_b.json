@@ -1,0 +1,438 @@
+{
+  "id": "F5_MAP_B",
+  "name": "Floor 5 MAP_B",
+  "floor": 5,
+  "mapId": "MAP_B",
+  "sourceTilemap": "res/maps/floor5b.tilemap",
+  "width": 23,
+  "height": 7,
+  "defaultStart": {
+    "x": 1,
+    "y": 1
+  },
+  "collisions": [
+    [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  ],
+  "actors": [
+    {
+      "type": "CHEST",
+      "id": "CHEST_5",
+      "x": 17,
+      "y": 3,
+      "script": [
+        {
+          "cmd": "IF_VARIABLE_FALSE",
+          "variable": "chest_open_f5_chest_5"
+        },
+        {
+          "cmd": "SET_VARIABLE_TRUE",
+          "variable": "chest_open_f5_chest_5"
+        },
+        {
+          "cmd": "TODO",
+          "note": "Locked chest logic: require key variable check before opening"
+        },
+        {
+          "cmd": "TODO_ITEM_GRANT",
+          "itemSource": "chest_item_3ethers",
+          "note": "Grant item(s) using inventory variable model"
+        },
+        {
+          "cmd": "TEXT",
+          "textRef": "str_chest_item_3ethers"
+        },
+        {
+          "cmd": "END_IF"
+        }
+      ]
+    },
+    {
+      "type": "CHEST",
+      "id": "CHEST_6",
+      "x": 19,
+      "y": 2,
+      "script": [
+        {
+          "cmd": "IF_VARIABLE_FALSE",
+          "variable": "chest_open_f5_chest_6"
+        },
+        {
+          "cmd": "SET_VARIABLE_TRUE",
+          "variable": "chest_open_f5_chest_6"
+        },
+        {
+          "cmd": "TODO",
+          "note": "Locked chest logic: require key variable check before opening"
+        },
+        {
+          "cmd": "TODO_ITEM_GRANT",
+          "itemSource": "chest_item_1elixir",
+          "note": "Grant item(s) using inventory variable model"
+        },
+        {
+          "cmd": "TEXT",
+          "textRef": "str_chest_item_1elixir"
+        },
+        {
+          "cmd": "END_IF"
+        }
+      ]
+    },
+    {
+      "type": "CHEST",
+      "id": "CHEST_7",
+      "x": 21,
+      "y": 3,
+      "script": [
+        {
+          "cmd": "IF_VARIABLE_FALSE",
+          "variable": "chest_open_f5_chest_7"
+        },
+        {
+          "cmd": "SET_VARIABLE_TRUE",
+          "variable": "chest_open_f5_chest_7"
+        },
+        {
+          "cmd": "TODO",
+          "note": "Locked chest logic: require key variable check before opening"
+        },
+        {
+          "cmd": "TODO_ITEM_GRANT",
+          "itemSource": "chest_item_1atkup_1defup",
+          "note": "Grant item(s) using inventory variable model"
+        },
+        {
+          "cmd": "TEXT",
+          "textRef": "str_chest_item_1atkup_1defup"
+        },
+        {
+          "cmd": "END_IF"
+        }
+      ]
+    },
+    {
+      "type": "DOOR",
+      "id": "DOOR_1",
+      "x": 3,
+      "y": 1,
+      "script": [
+        {
+          "cmd": "TODO_DOOR_INTERACT",
+          "doorType": "DOOR_NEXT_LEVEL",
+          "magicKeyUnlock": false,
+          "note": "Use trigger/interaction checks and variables for door state"
+        }
+      ]
+    },
+    {
+      "type": "SCONCE",
+      "id": "SCONCE_STATIC",
+      "x": 2,
+      "y": 1,
+      "flameColor": "FLAME_RED",
+      "startsLit": true,
+      "script": [
+        {
+          "cmd": "SET_VARIABLE_TRUE",
+          "variable": "sconce_lit_f5_sconce_static_2_1",
+          "when": "ON_LIGHT"
+        },
+        {
+          "cmd": "TODO_CALLBACK",
+          "callback": null,
+          "note": "Handle special on_lit puzzle logic"
+        }
+      ]
+    },
+    {
+      "type": "SCONCE",
+      "id": "SCONCE_STATIC",
+      "x": 4,
+      "y": 1,
+      "flameColor": "FLAME_RED",
+      "startsLit": true,
+      "script": [
+        {
+          "cmd": "SET_VARIABLE_TRUE",
+          "variable": "sconce_lit_f5_sconce_static_4_1",
+          "when": "ON_LIGHT"
+        },
+        {
+          "cmd": "TODO_CALLBACK",
+          "callback": null,
+          "note": "Handle special on_lit puzzle logic"
+        }
+      ]
+    },
+    {
+      "type": "NPC",
+      "id": "NPC_1",
+      "x": 3,
+      "y": 3,
+      "monsterType": "MONSTER_DEATHKNIGHT",
+      "powerTier": "S_TIER",
+      "script": [
+        {
+          "cmd": "TODO_NPC_ACTION",
+          "callback": "on_npc_action",
+          "monsterType": "MONSTER_DEATHKNIGHT",
+          "powerTier": "S_TIER",
+          "note": "Map NPC interaction + potential battle start"
+        }
+      ]
+    },
+    {
+      "type": "NPC",
+      "id": "NPC_2",
+      "x": 11,
+      "y": 3,
+      "monsterType": "MONSTER_GELATINOUS_CUBE",
+      "powerTier": "A_TIER",
+      "script": [
+        {
+          "cmd": "TODO_NPC_ACTION",
+          "callback": "on_npc_action",
+          "monsterType": "MONSTER_GELATINOUS_CUBE",
+          "powerTier": "A_TIER",
+          "note": "Map NPC interaction + potential battle start"
+        }
+      ]
+    }
+  ],
+  "triggers": [
+    {
+      "type": "EXIT",
+      "x": 3,
+      "y": 5,
+      "script": [
+        {
+          "cmd": "SWITCH_SCENE",
+          "toScene": "F5_MAP_A",
+          "toX": 3,
+          "toY": 18,
+          "direction": "DOWN",
+          "fade": "EXIT_STAIRS"
+        }
+      ]
+    },
+    {
+      "type": "EXIT",
+      "x": 11,
+      "y": 5,
+      "script": [
+        {
+          "cmd": "SWITCH_SCENE",
+          "toScene": "F5_MAP_A",
+          "toX": 26,
+          "toY": 6,
+          "direction": "DOWN",
+          "fade": "EXIT_STAIRS"
+        }
+      ]
+    },
+    {
+      "type": "EXIT",
+      "x": 19,
+      "y": 5,
+      "script": [
+        {
+          "cmd": "SWITCH_SCENE",
+          "toScene": "F5_MAP_A",
+          "toX": 2,
+          "toY": 9,
+          "direction": "DOWN",
+          "fade": "EXIT_STAIRS"
+        }
+      ]
+    },
+    {
+      "type": "EXIT",
+      "x": 3,
+      "y": 1,
+      "script": [
+        {
+          "cmd": "SWITCH_SCENE",
+          "toScene": "F6_MAP_A",
+          "toX": 8,
+          "toY": 7,
+          "direction": "UP",
+          "fade": "EXIT_STAIRS"
+        }
+      ]
+    }
+  ]
+}

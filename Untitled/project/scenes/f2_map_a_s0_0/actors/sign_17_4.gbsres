@@ -1,0 +1,35 @@
+{
+  "_resourceType": "actor",
+  "_index": 2,
+  "id": "14d95348-8eaa-455e-9c4f-89b7f6f5b392",
+  "symbol": "actor_sign_17_4",
+  "prefabId": "",
+  "name": "SIGN_17_4",
+  "x": 17,
+  "y": 4,
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "11b5452b-187c-43a3-afb1-a1f4f74ffda2",
+  "paletteId": "",
+  "direction": "down",
+  "moveSpeed": 1,
+  "animSpeed": 15,
+  "isPinned": false,
+  "persistent": false,
+  "collisionGroup": "",
+  "prefabScriptOverrides": {},
+  "script": [
+    {
+      "id": "798fed95-ed25-4f55-8c59-f9343ece1590",
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": "str_floor2_sign_items_room"
+      }
+    }
+  ],
+  "startScript": [],
+  "updateScript": [],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": []
+}

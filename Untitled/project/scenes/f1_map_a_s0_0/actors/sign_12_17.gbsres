@@ -1,0 +1,35 @@
+{
+  "_resourceType": "actor",
+  "_index": 3,
+  "id": "a96a8358-e102-44e8-9d5d-483988d2d296",
+  "symbol": "actor_sign_12_17",
+  "prefabId": "",
+  "name": "SIGN_12_17",
+  "x": 12,
+  "y": 17,
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "11b5452b-187c-43a3-afb1-a1f4f74ffda2",
+  "paletteId": "",
+  "direction": "down",
+  "moveSpeed": 1,
+  "animSpeed": 15,
+  "isPinned": false,
+  "persistent": false,
+  "collisionGroup": "",
+  "prefabScriptOverrides": {},
+  "script": [
+    {
+      "id": "30922ad8-c1b5-4899-9454-4fe8010af7a0",
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": "str_floor1_sign_tunnel_cave_in"
+      }
+    }
+  ],
+  "startScript": [],
+  "updateScript": [],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": []
+}

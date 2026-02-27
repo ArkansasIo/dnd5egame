@@ -1,0 +1,2089 @@
+{
+  "id": "F7_MAP_A",
+  "name": "Floor 7 MAP_A",
+  "floor": 7,
+  "mapId": "MAP_A",
+  "sourceTilemap": "res/maps/floor7.tilemap",
+  "width": 32,
+  "height": 32,
+  "defaultStart": {
+    "x": 8,
+    "y": 30
+  },
+  "collisions": [
+    [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    [
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    [
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1
+    ],
+    [
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1
+    ],
+    [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1
+    ],
+    [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  ],
+  "actors": [
+    {
+      "type": "CHEST",
+      "id": "CHEST_1",
+      "x": 2,
+      "y": 1,
+      "script": [
+        {
+          "cmd": "IF_VARIABLE_FALSE",
+          "variable": "chest_open_f7_chest_1"
+        },
+        {
+          "cmd": "SET_VARIABLE_TRUE",
+          "variable": "chest_open_f7_chest_1"
+        },
+        {
+          "cmd": "TODO_CALLBACK",
+          "callback": "chest_add_magic_key",
+          "note": "Implement callback with equivalent GB Studio custom events"
+        },
+        {
+          "cmd": "TEXT",
+          "text": "Chest opened."
+        },
+        {
+          "cmd": "END_IF"
+        }
+      ]
+    },
+    {
+      "type": "CHEST",
+      "id": "CHEST_2",
+      "x": 18,
+      "y": 1,
+      "script": [
+        {
+          "cmd": "IF_VARIABLE_FALSE",
+          "variable": "chest_open_f7_chest_2"
+        },
+        {
+          "cmd": "SET_VARIABLE_TRUE",
+          "variable": "chest_open_f7_chest_2"
+        },
+        {
+          "cmd": "TODO_CALLBACK",
+          "callback": "chest_add_magic_key",
+          "note": "Implement callback with equivalent GB Studio custom events"
+        },
+        {
+          "cmd": "TEXT",
+          "text": "Chest opened."
+        },
+        {
+          "cmd": "END_IF"
+        }
+      ]
+    },
+    {
+      "type": "CHEST",
+      "id": "CHEST_3",
+      "x": 6,
+      "y": 5,
+      "script": [
+        {
+          "cmd": "IF_VARIABLE_FALSE",
+          "variable": "chest_open_f7_chest_3"
+        },
+        {
+          "cmd": "SET_VARIABLE_TRUE",
+          "variable": "chest_open_f7_chest_3"
+        },
+        {
+          "cmd": "TODO_ITEM_GRANT",
+          "itemSource": "chest_item_haste_pot",
+          "note": "Grant item(s) using inventory variable model"
+        },
+        {
+          "cmd": "TEXT",
+          "textRef": "str_chest_item_haste_pot"
+        },
+        {
+          "cmd": "END_IF"
+        }
+      ]
+    },
+    {
+      "type": "CHEST",
+      "id": "CHEST_4",
+      "x": 14,
+      "y": 5,
+      "script": [
+        {
+          "cmd": "IF_VARIABLE_FALSE",
+          "variable": "chest_open_f7_chest_4"
+        },
+        {
+          "cmd": "SET_VARIABLE_TRUE",
+          "variable": "chest_open_f7_chest_4"
+        },
+        {
+          "cmd": "TODO_ITEM_GRANT",
+          "itemSource": "chest_item_regen_pot",
+          "note": "Grant item(s) using inventory variable model"
+        },
+        {
+          "cmd": "TEXT",
+          "textRef": "str_chest_item_regen_pot"
+        },
+        {
+          "cmd": "END_IF"
+        }
+      ]
+    },
+    {
+      "type": "CHEST",
+      "id": "CHEST_5",
+      "x": 10,
+      "y": 17,
+      "script": [
+        {
+          "cmd": "IF_VARIABLE_FALSE",
+          "variable": "chest_open_f7_chest_5"
+        },
+        {
+          "cmd": "SET_VARIABLE_TRUE",
+          "variable": "chest_open_f7_chest_5"
+        },
+        {
+          "cmd": "TODO_CALLBACK",
+          "callback": "floor7_chest_on_open",
+          "note": "Implement callback with equivalent GB Studio custom events"
+        },
+        {
+          "cmd": "TODO_ITEM_GRANT",
+          "itemSource": "chest_item_3elixirs",
+          "note": "Grant item(s) using inventory variable model"
+        },
+        {
+          "cmd": "TEXT",
+          "textRef": "str_chest_item_3elixirs"
+        },
+        {
+          "cmd": "END_IF"
+        }
+      ]
+    },
+    {
+      "type": "CHEST",
+      "id": "CHEST_6",
+      "x": 25,
+      "y": 28,
+      "script": [
+        {
+          "cmd": "IF_VARIABLE_FALSE",
+          "variable": "chest_open_f7_chest_6"
+        },
+        {
+          "cmd": "SET_VARIABLE_TRUE",
+          "variable": "chest_open_f7_chest_6"
+        },
+        {
+          "cmd": "TODO_CALLBACK",
+          "callback": "floor7_chest_on_open",
+          "note": "Implement callback with equivalent GB Studio custom events"
+        },
+        {
+          "cmd": "TODO_ITEM_GRANT",
+          "itemSource": "chest_item_regen_pot",
+          "note": "Grant item(s) using inventory variable model"
+        },
+        {
+          "cmd": "TEXT",
+          "textRef": "str_chest_item_regen_pot"
+        },
+        {
+          "cmd": "END_IF"
+        }
+      ]
+    },
+    {
+      "type": "CHEST",
+      "id": "CHEST_7",
+      "x": 30,
+      "y": 22,
+      "script": [
+        {
+          "cmd": "IF_VARIABLE_FALSE",
+          "variable": "chest_open_f7_chest_7"
+        },
+        {
+          "cmd": "SET_VARIABLE_TRUE",
+          "variable": "chest_open_f7_chest_7"
+        },
+        {
+          "cmd": "TODO_ITEM_GRANT",
+          "itemSource": "chest_item_regen_pot",
+          "note": "Grant item(s) using inventory variable model"
+        },
+        {
+          "cmd": "TEXT",
+          "textRef": "str_chest_item_regen_pot"
+        },
+        {
+          "cmd": "END_IF"
+        }
+      ]
+    },
+    {
+      "type": "CHEST",
+      "id": "CHEST_8",
+      "x": 25,
+      "y": 18,
+      "script": [
+        {
+          "cmd": "IF_VARIABLE_FALSE",
+          "variable": "chest_open_f7_chest_8"
+        },
+        {
+          "cmd": "SET_VARIABLE_TRUE",
+          "variable": "chest_open_f7_chest_8"
+        },
+        {
+          "cmd": "TODO_ITEM_GRANT",
+          "itemSource": "chest_item_1pot",
+          "note": "Grant item(s) using inventory variable model"
+        },
+        {
+          "cmd": "TEXT",
+          "textRef": "str_chest_item_1pots"
+        },
+        {
+          "cmd": "END_IF"
+        }
+      ]
+    },
+    {
+      "type": "SIGN",
+      "id": "SIGN_10_26",
+      "x": 10,
+      "y": 26,
+      "direction": "UP",
+      "script": [
+        {
+          "cmd": "TEXT",
+          "textRef": "str_floor7_riddle"
+        }
+      ]
+    },
+    {
+      "type": "LEVER",
+      "id": "LEVER_1",
+      "x": 7,
+      "y": 28,
+      "script": [
+        {
+          "cmd": "TOGGLE_VARIABLE",
+          "variable": "lever_on_f7_lever_1"
+        },
+        {
+          "cmd": "TODO_CALLBACK",
+          "callback": "on_pulled",
+          "note": "Apply linked door/sconce changes"
+        }
+      ]
+    },
+    {
+      "type": "LEVER",
+      "id": "LEVER_2",
+      "x": 9,
+      "y": 28,
+      "script": [
+        {
+          "cmd": "TOGGLE_VARIABLE",
+          "variable": "lever_on_f7_lever_2"
+        },
+        {
+          "cmd": "TODO_CALLBACK",
+          "callback": "on_pulled",
+          "note": "Apply linked door/sconce changes"
+        }
+      ]
+    },
+    {
+      "type": "DOOR",
+      "id": "DOOR_1",
+      "x": 27,
+      "y": 5,
+      "script": [
+        {
+          "cmd": "TODO_DOOR_INTERACT",
+          "doorType": "DOOR_NEXT_LEVEL",
+          "magicKeyUnlock": false,
+          "note": "Use trigger/interaction checks and variables for door state"
+        }
+      ]
+    },
+    {
+      "type": "DOOR",
+      "id": "DOOR_2",
+      "x": 8,
+      "y": 26,
+      "script": [
+        {
+          "cmd": "TODO_DOOR_INTERACT",
+          "doorType": "DOOR_NEXT_LEVEL",
+          "magicKeyUnlock": false,
+          "note": "Use trigger/interaction checks and variables for door state"
+        }
+      ]
+    },
+    {
+      "type": "DOOR",
+      "id": "DOOR_3",
+      "x": 7,
+      "y": 26,
+      "script": [
+        {
+          "cmd": "TODO_DOOR_INTERACT",
+          "doorType": "DOOR_STAIRS_DOWN",
+          "magicKeyUnlock": false,
+          "note": "Use trigger/interaction checks and variables for door state"
+        }
+      ]
+    },
+    {
+      "type": "DOOR",
+      "id": "DOOR_4",
+      "x": 9,
+      "y": 26,
+      "script": [
+        {
+          "cmd": "TODO_DOOR_INTERACT",
+          "doorType": "DOOR_STAIRS_DOWN",
+          "magicKeyUnlock": false,
+          "note": "Use trigger/interaction checks and variables for door state"
+        }
+      ]
+    },
+    {
+      "type": "DOOR",
+      "id": "DOOR_5",
+      "x": 7,
+      "y": 9,
+      "script": [
+        {
+          "cmd": "TODO_DOOR_INTERACT",
+          "doorType": "DOOR_NORMAL",
+          "magicKeyUnlock": true,
+          "note": "Use trigger/interaction checks and variables for door state"
+        }
+      ]
+    },
+    {
+      "type": "DOOR",
+      "id": "DOOR_6",
+      "x": 2,
+      "y": 4,
+      "script": [
+        {
+          "cmd": "TODO_DOOR_INTERACT",
+          "doorType": "DOOR_NORMAL",
+          "magicKeyUnlock": false,
+          "note": "Use trigger/interaction checks and variables for door state"
+        }
+      ]
+    },
+    {
+      "type": "DOOR",
+      "id": "DOOR_7",
+      "x": 13,
+      "y": 9,
+      "script": [
+        {
+          "cmd": "TODO_DOOR_INTERACT",
+          "doorType": "DOOR_NORMAL",
+          "magicKeyUnlock": true,
+          "note": "Use trigger/interaction checks and variables for door state"
+        }
+      ]
+    },
+    {
+      "type": "DOOR",
+      "id": "DOOR_8",
+      "x": 18,
+      "y": 4,
+      "script": [
+        {
+          "cmd": "TODO_DOOR_INTERACT",
+          "doorType": "DOOR_NORMAL",
+          "magicKeyUnlock": false,
+          "note": "Use trigger/interaction checks and variables for door state"
+        }
+      ]
+    },
+    {
+      "type": "SCONCE",
+      "id": "SCONCE_1",
+      "x": 3,
+      "y": 27,
+      "flameColor": "FLAME_NONE",
+      "startsLit": false,
+      "script": [
+        {
+          "cmd": "SET_VARIABLE_TRUE",
+          "variable": "sconce_lit_f7_sconce_1_3_27",
+          "when": "ON_LIGHT"
+        },
+        {
+          "cmd": "TODO_CALLBACK",
+          "callback": null,
+          "note": "Handle special on_lit puzzle logic"
+        }
+      ]
+    },
+    {
+      "type": "SCONCE",
+      "id": "SCONCE_2",
+      "x": 3,
+      "y": 9,
+      "flameColor": "FLAME_NONE",
+      "startsLit": false,
+      "script": [
+        {
+          "cmd": "SET_VARIABLE_TRUE",
+          "variable": "sconce_lit_f7_sconce_2_3_9",
+          "when": "ON_LIGHT"
+        },
+        {
+          "cmd": "TODO_CALLBACK",
+          "callback": null,
+          "note": "Handle special on_lit puzzle logic"
+        }
+      ]
+    },
+    {
+      "type": "SCONCE",
+      "id": "SCONCE_3",
+      "x": 3,
+      "y": 4,
+      "flameColor": "FLAME_NONE",
+      "startsLit": false,
+      "script": [
+        {
+          "cmd": "SET_VARIABLE_TRUE",
+          "variable": "sconce_lit_f7_sconce_3_3_4",
+          "when": "ON_LIGHT"
+        },
+        {
+          "cmd": "TODO_CALLBACK",
+          "callback": "on_lit",
+          "note": "Handle special on_lit puzzle logic"
+        }
+      ]
+    },
+    {
+      "type": "SCONCE",
+      "id": "SCONCE_4",
+      "x": 13,
+      "y": 27,
+      "flameColor": "FLAME_NONE",
+      "startsLit": false,
+      "script": [
+        {
+          "cmd": "SET_VARIABLE_TRUE",
+          "variable": "sconce_lit_f7_sconce_4_13_27",
+          "when": "ON_LIGHT"
+        },
+        {
+          "cmd": "TODO_CALLBACK",
+          "callback": null,
+          "note": "Handle special on_lit puzzle logic"
+        }
+      ]
+    },
+    {
+      "type": "SCONCE",
+      "id": "SCONCE_5",
+      "x": 17,
+      "y": 9,
+      "flameColor": "FLAME_NONE",
+      "startsLit": false,
+      "script": [
+        {
+          "cmd": "SET_VARIABLE_TRUE",
+          "variable": "sconce_lit_f7_sconce_5_17_9",
+          "when": "ON_LIGHT"
+        },
+        {
+          "cmd": "TODO_CALLBACK",
+          "callback": null,
+          "note": "Handle special on_lit puzzle logic"
+        }
+      ]
+    },
+    {
+      "type": "SCONCE",
+      "id": "SCONCE_6",
+      "x": 17,
+      "y": 4,
+      "flameColor": "FLAME_NONE",
+      "startsLit": false,
+      "script": [
+        {
+          "cmd": "SET_VARIABLE_TRUE",
+          "variable": "sconce_lit_f7_sconce_6_17_4",
+          "when": "ON_LIGHT"
+        },
+        {
+          "cmd": "TODO_CALLBACK",
+          "callback": "on_lit",
+          "note": "Handle special on_lit puzzle logic"
+        }
+      ]
+    },
+    {
+      "type": "SCONCE",
+      "id": "SCONCE_STATIC",
+      "x": 6,
+      "y": 26,
+      "flameColor": "FLAME_GREEN",
+      "startsLit": true,
+      "script": [
+        {
+          "cmd": "SET_VARIABLE_TRUE",
+          "variable": "sconce_lit_f7_sconce_static_6_26",
+          "when": "ON_LIGHT"
+        },
+        {
+          "cmd": "TODO_CALLBACK",
+          "callback": null,
+          "note": "Handle special on_lit puzzle logic"
+        }
+      ]
+    },
+    {
+      "type": "SCONCE",
+      "id": "SCONCE_STATIC",
+      "x": 22,
+      "y": 27,
+      "flameColor": "FLAME_GREEN",
+      "startsLit": true,
+      "script": [
+        {
+          "cmd": "SET_VARIABLE_TRUE",
+          "variable": "sconce_lit_f7_sconce_static_22_27",
+          "when": "ON_LIGHT"
+        },
+        {
+          "cmd": "TODO_CALLBACK",
+          "callback": null,
+          "note": "Handle special on_lit puzzle logic"
+        }
+      ]
+    },
+    {
+      "type": "SCONCE",
+      "id": "SCONCE_STATIC",
+      "x": 1,
+      "y": 16,
+      "flameColor": "FLAME_GREEN",
+      "startsLit": true,
+      "script": [
+        {
+          "cmd": "SET_VARIABLE_TRUE",
+          "variable": "sconce_lit_f7_sconce_static_1_16",
+          "when": "ON_LIGHT"
+        },
+        {
+          "cmd": "TODO_CALLBACK",
+          "callback": null,
+          "note": "Handle special on_lit puzzle logic"
+        }
+      ]
+    },
+    {
+      "type": "SCONCE",
+      "id": "SCONCE_STATIC",
+      "x": 3,
+      "y": 16,
+      "flameColor": "FLAME_GREEN",
+      "startsLit": true,
+      "script": [
+        {
+          "cmd": "SET_VARIABLE_TRUE",
+          "variable": "sconce_lit_f7_sconce_static_3_16",
+          "when": "ON_LIGHT"
+        },
+        {
+          "cmd": "TODO_CALLBACK",
+          "callback": null,
+          "note": "Handle special on_lit puzzle logic"
+        }
+      ]
+    },
+    {
+      "type": "SCONCE",
+      "id": "SCONCE_STATIC",
+      "x": 9,
+      "y": 16,
+      "flameColor": "FLAME_GREEN",
+      "startsLit": true,
+      "script": [
+        {
+          "cmd": "SET_VARIABLE_TRUE",
+          "variable": "sconce_lit_f7_sconce_static_9_16",
+          "when": "ON_LIGHT"
+        },
+        {
+          "cmd": "TODO_CALLBACK",
+          "callback": null,
+          "note": "Handle special on_lit puzzle logic"
+        }
+      ]
+    },
+    {
+      "type": "SCONCE",
+      "id": "SCONCE_STATIC",
+      "x": 11,
+      "y": 16,
+      "flameColor": "FLAME_GREEN",
+      "startsLit": true,
+      "script": [
+        {
+          "cmd": "SET_VARIABLE_TRUE",
+          "variable": "sconce_lit_f7_sconce_static_11_16",
+          "when": "ON_LIGHT"
+        },
+        {
+          "cmd": "TODO_CALLBACK",
+          "callback": null,
+          "note": "Handle special on_lit puzzle logic"
+        }
+      ]
+    },
+    {
+      "type": "SCONCE",
+      "id": "SCONCE_STATIC",
+      "x": 2,
+      "y": 0,
+      "flameColor": "FLAME_GREEN",
+      "startsLit": true,
+      "script": [
+        {
+          "cmd": "SET_VARIABLE_TRUE",
+          "variable": "sconce_lit_f7_sconce_static_2_0",
+          "when": "ON_LIGHT"
+        },
+        {
+          "cmd": "TODO_CALLBACK",
+          "callback": null,
+          "note": "Handle special on_lit puzzle logic"
+        }
+      ]
+    },
+    {
+      "type": "SCONCE",
+      "id": "SCONCE_STATIC",
+      "x": 8,
+      "y": 4,
+      "flameColor": "FLAME_GREEN",
+      "startsLit": true,
+      "script": [
+        {
+          "cmd": "SET_VARIABLE_TRUE",
+          "variable": "sconce_lit_f7_sconce_static_8_4",
+          "when": "ON_LIGHT"
+        },
+        {
+          "cmd": "TODO_CALLBACK",
+          "callback": null,
+          "note": "Handle special on_lit puzzle logic"
+        }
+      ]
+    },
+    {
+      "type": "SCONCE",
+      "id": "SCONCE_STATIC",
+      "x": 12,
+      "y": 4,
+      "flameColor": "FLAME_GREEN",
+      "startsLit": true,
+      "script": [
+        {
+          "cmd": "SET_VARIABLE_TRUE",
+          "variable": "sconce_lit_f7_sconce_static_12_4",
+          "when": "ON_LIGHT"
+        },
+        {
+          "cmd": "TODO_CALLBACK",
+          "callback": null,
+          "note": "Handle special on_lit puzzle logic"
+        }
+      ]
+    },
+    {
+      "type": "SCONCE",
+      "id": "SCONCE_STATIC",
+      "x": 18,
+      "y": 0,
+      "flameColor": "FLAME_GREEN",
+      "startsLit": true,
+      "script": [
+        {
+          "cmd": "SET_VARIABLE_TRUE",
+          "variable": "sconce_lit_f7_sconce_static_18_0",
+          "when": "ON_LIGHT"
+        },
+        {
+          "cmd": "TODO_CALLBACK",
+          "callback": null,
+          "note": "Handle special on_lit puzzle logic"
+        }
+      ]
+    },
+    {
+      "type": "SCONCE",
+      "id": "SCONCE_STATIC",
+      "x": 26,
+      "y": 5,
+      "flameColor": "FLAME_BLUE",
+      "startsLit": true,
+      "script": [
+        {
+          "cmd": "SET_VARIABLE_TRUE",
+          "variable": "sconce_lit_f7_sconce_static_26_5",
+          "when": "ON_LIGHT"
+        },
+        {
+          "cmd": "TODO_CALLBACK",
+          "callback": null,
+          "note": "Handle special on_lit puzzle logic"
+        }
+      ]
+    },
+    {
+      "type": "SCONCE",
+      "id": "SCONCE_STATIC",
+      "x": 28,
+      "y": 5,
+      "flameColor": "FLAME_GREEN",
+      "startsLit": true,
+      "script": [
+        {
+          "cmd": "SET_VARIABLE_TRUE",
+          "variable": "sconce_lit_f7_sconce_static_28_5",
+          "when": "ON_LIGHT"
+        },
+        {
+          "cmd": "TODO_CALLBACK",
+          "callback": null,
+          "note": "Handle special on_lit puzzle logic"
+        }
+      ]
+    },
+    {
+      "type": "NPC",
+      "id": "NPC_1",
+      "x": 27,
+      "y": 7,
+      "monsterType": "MONSTER_BEHOLDER",
+      "powerTier": "S_TIER",
+      "script": [
+        {
+          "cmd": "TODO_NPC_ACTION",
+          "callback": "on_npc_action",
+          "monsterType": "MONSTER_BEHOLDER",
+          "powerTier": "S_TIER",
+          "note": "Map NPC interaction + potential battle start"
+        }
+      ]
+    },
+    {
+      "type": "NPC",
+      "id": "NPC_2",
+      "x": 2,
+      "y": 17,
+      "monsterType": "MONSTER_DISPLACER_BEAST",
+      "powerTier": "A_TIER",
+      "script": [
+        {
+          "cmd": "TODO_NPC_ACTION",
+          "callback": "on_npc_action",
+          "monsterType": "MONSTER_DISPLACER_BEAST",
+          "powerTier": "A_TIER",
+          "note": "Map NPC interaction + potential battle start"
+        }
+      ]
+    }
+  ],
+  "triggers": [
+    {
+      "type": "EXIT",
+      "x": 8,
+      "y": 26,
+      "script": [
+        {
+          "cmd": "SWITCH_SCENE",
+          "toScene": "F7_MAP_A",
+          "toX": 27,
+          "toY": 9,
+          "direction": "UP",
+          "fade": "EXIT_STAIRS"
+        }
+      ]
+    },
+    {
+      "type": "EXIT",
+      "x": 27,
+      "y": 9,
+      "script": [
+        {
+          "cmd": "SWITCH_SCENE",
+          "toScene": "F7_MAP_A",
+          "toX": 8,
+          "toY": 26,
+          "direction": "DOWN",
+          "fade": "EXIT_STAIRS"
+        }
+      ]
+    },
+    {
+      "type": "EXIT",
+      "x": 7,
+      "y": 26,
+      "script": [
+        {
+          "cmd": "SWITCH_SCENE",
+          "toScene": "F7_MAP_A",
+          "toX": 2,
+          "toY": 19,
+          "direction": "UP",
+          "fade": "EXIT_STAIRS"
+        }
+      ]
+    },
+    {
+      "type": "EXIT",
+      "x": 2,
+      "y": 19,
+      "script": [
+        {
+          "cmd": "SWITCH_SCENE",
+          "toScene": "F7_MAP_A",
+          "toX": 7,
+          "toY": 26,
+          "direction": "DOWN",
+          "fade": "EXIT_STAIRS"
+        }
+      ]
+    },
+    {
+      "type": "EXIT",
+      "x": 9,
+      "y": 26,
+      "script": [
+        {
+          "cmd": "SWITCH_SCENE",
+          "toScene": "F7_MAP_A",
+          "toX": 10,
+          "toY": 19,
+          "direction": "UP",
+          "fade": "EXIT_STAIRS"
+        }
+      ]
+    },
+    {
+      "type": "EXIT",
+      "x": 10,
+      "y": 19,
+      "script": [
+        {
+          "cmd": "SWITCH_SCENE",
+          "toScene": "F7_MAP_A",
+          "toX": 9,
+          "toY": 26,
+          "direction": "DOWN",
+          "fade": "EXIT_STAIRS"
+        }
+      ]
+    },
+    {
+      "type": "EXIT",
+      "x": 1,
+      "y": 28,
+      "script": [
+        {
+          "cmd": "SWITCH_SCENE",
+          "toScene": "F7_MAP_A",
+          "toX": 7,
+          "toY": 11,
+          "direction": "HERE",
+          "fade": "EXIT_PORTAL"
+        }
+      ]
+    },
+    {
+      "type": "EXIT",
+      "x": 9,
+      "y": 6,
+      "script": [
+        {
+          "cmd": "SWITCH_SCENE",
+          "toScene": "F7_MAP_A",
+          "toX": 7,
+          "toY": 29,
+          "direction": "HERE",
+          "fade": "EXIT_HOLE"
+        }
+      ]
+    },
+    {
+      "type": "EXIT",
+      "x": 15,
+      "y": 28,
+      "script": [
+        {
+          "cmd": "SWITCH_SCENE",
+          "toScene": "F7_MAP_A",
+          "toX": 13,
+          "toY": 11,
+          "direction": "HERE",
+          "fade": "EXIT_PORTAL"
+        }
+      ]
+    },
+    {
+      "type": "EXIT",
+      "x": 11,
+      "y": 6,
+      "script": [
+        {
+          "cmd": "SWITCH_SCENE",
+          "toScene": "F7_MAP_A",
+          "toX": 9,
+          "toY": 29,
+          "direction": "HERE",
+          "fade": "EXIT_HOLE"
+        }
+      ]
+    },
+    {
+      "type": "EXIT",
+      "x": 24,
+      "y": 7,
+      "script": [
+        {
+          "cmd": "SWITCH_SCENE",
+          "toScene": "F7_MAP_A",
+          "toX": 31,
+          "toY": 29,
+          "direction": "LEFT",
+          "fade": "EXIT_STAIRS"
+        }
+      ]
+    },
+    {
+      "type": "EXIT",
+      "x": 31,
+      "y": 29,
+      "script": [
+        {
+          "cmd": "SWITCH_SCENE",
+          "toScene": "F7_MAP_A",
+          "toX": 24,
+          "toY": 7,
+          "direction": "RIGHT",
+          "fade": "EXIT_STAIRS"
+        }
+      ]
+    },
+    {
+      "type": "EXIT",
+      "x": 27,
+      "y": 5,
+      "script": [
+        {
+          "cmd": "SWITCH_SCENE",
+          "toScene": "F8_MAP_A",
+          "toX": null,
+          "toY": null,
+          "direction": "UP",
+          "fade": "EXIT_STAIRS"
+        }
+      ]
+    }
+  ]
+}

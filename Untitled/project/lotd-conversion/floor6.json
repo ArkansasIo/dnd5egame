@@ -1,0 +1,511 @@
+{
+  "sourceFile": "src/floor6.c",
+  "floorNumber": 6,
+  "id": "99",
+  "defaultX": 8,
+  "defaultY": 7,
+  "maps": [
+    {
+      "id": "MAP_A",
+      "bank": "BANK_17",
+      "dataSymbol": "floor_six_a",
+      "width": 32,
+      "height": 32,
+      "sourceTilemap": "res/maps/floor6.tilemap"
+    },
+    {
+      "id": "MAP_B",
+      "bank": "BANK_17",
+      "dataSymbol": "floor_six_b",
+      "width": 16,
+      "height": 8,
+      "sourceTilemap": "res/maps/floor6b.tilemap"
+    }
+  ],
+  "chests": [
+    {
+      "id": "CHEST_1",
+      "map": "MAP_A",
+      "x": 12,
+      "y": 16,
+      "locked": "false",
+      "magicKeyUnlock": "false",
+      "openMessage": "str_chest_item_1elixir",
+      "items": "chest_item_1elixir",
+      "onOpen": null
+    },
+    {
+      "id": "CHEST_2",
+      "map": "MAP_A",
+      "x": 7,
+      "y": 25,
+      "locked": "false",
+      "magicKeyUnlock": "false",
+      "openMessage": "NULL",
+      "items": "NULL",
+      "onOpen": "chest_add_magic_key"
+    },
+    {
+      "id": "CHEST_3",
+      "map": "MAP_A",
+      "x": 20,
+      "y": 25,
+      "locked": "false",
+      "magicKeyUnlock": "false",
+      "openMessage": "NULL",
+      "items": "NULL",
+      "onOpen": "chest_add_magic_key"
+    },
+    {
+      "id": "CHEST_4",
+      "map": "MAP_A",
+      "x": 26,
+      "y": 4,
+      "locked": "true",
+      "magicKeyUnlock": "true",
+      "openMessage": "str_chest_item_3potions",
+      "items": "chest_item_3potions",
+      "onOpen": null
+    },
+    {
+      "id": "CHEST_5",
+      "map": "MAP_A",
+      "x": 27,
+      "y": 4,
+      "locked": "true",
+      "magicKeyUnlock": "true",
+      "openMessage": "str_chest_item_3regen",
+      "items": "chest_item_3regen",
+      "onOpen": null
+    },
+    {
+      "id": "CHEST_6",
+      "map": "MAP_A",
+      "x": 28,
+      "y": 4,
+      "locked": "true",
+      "magicKeyUnlock": "true",
+      "openMessage": "str_chest_item_3ethers",
+      "items": "chest_item_3ethers",
+      "onOpen": null
+    },
+    {
+      "id": "CHEST_7",
+      "map": "MAP_B",
+      "x": 11,
+      "y": 3,
+      "locked": "false",
+      "magicKeyUnlock": "false",
+      "openMessage": "str_chest_item_1pots",
+      "items": "chest_item_1pot",
+      "onOpen": null
+    },
+    {
+      "id": "CHEST_8",
+      "map": "MAP_B",
+      "x": 13,
+      "y": 3,
+      "locked": "false",
+      "magicKeyUnlock": "false",
+      "openMessage": "str_chest_item_1eths",
+      "items": "chest_item_1eth",
+      "onOpen": null
+    }
+  ],
+  "exits": [
+    {
+      "map": "MAP_A",
+      "x": 8,
+      "y": 1,
+      "toMap": "MAP_B",
+      "toX": 3,
+      "toY": 6,
+      "heading": "UP",
+      "exitType": "EXIT_STAIRS",
+      "toFloorBank": null
+    },
+    {
+      "map": "MAP_B",
+      "x": 3,
+      "y": 6,
+      "toMap": "MAP_A",
+      "toX": 8,
+      "toY": 1,
+      "heading": "DOWN",
+      "exitType": "EXIT_STAIRS",
+      "toFloorBank": null
+    },
+    {
+      "map": "MAP_A",
+      "x": 2,
+      "y": 18,
+      "toMap": "MAP_A",
+      "toX": 20,
+      "toY": 9,
+      "heading": "UP",
+      "exitType": "EXIT_STAIRS",
+      "toFloorBank": null
+    },
+    {
+      "map": "MAP_A",
+      "x": 20,
+      "y": 9,
+      "toMap": "MAP_A",
+      "toX": 2,
+      "toY": 18,
+      "heading": "DOWN",
+      "exitType": "EXIT_STAIRS",
+      "toFloorBank": null
+    },
+    {
+      "map": "MAP_A",
+      "x": 12,
+      "y": 19,
+      "toMap": "MAP_A",
+      "toX": 30,
+      "toY": 10,
+      "heading": "UP",
+      "exitType": "EXIT_STAIRS",
+      "toFloorBank": null
+    },
+    {
+      "map": "MAP_A",
+      "x": 30,
+      "y": 10,
+      "toMap": "MAP_A",
+      "toX": 12,
+      "toY": 19,
+      "heading": "DOWN",
+      "exitType": "EXIT_STAIRS",
+      "toFloorBank": null
+    },
+    {
+      "map": "MAP_A",
+      "x": 4,
+      "y": 20,
+      "toMap": "MAP_A",
+      "toX": 5,
+      "toY": 4,
+      "heading": "HERE",
+      "exitType": "EXIT_HOLE",
+      "toFloorBank": null
+    },
+    {
+      "map": "MAP_A",
+      "x": 7,
+      "y": 18,
+      "toMap": "MAP_A",
+      "toX": 8,
+      "toY": 2,
+      "heading": "HERE",
+      "exitType": "EXIT_HOLE",
+      "toFloorBank": null
+    },
+    {
+      "map": "MAP_A",
+      "x": 10,
+      "y": 20,
+      "toMap": "MAP_A",
+      "toX": 11,
+      "toY": 4,
+      "heading": "HERE",
+      "exitType": "EXIT_HOLE",
+      "toFloorBank": null
+    },
+    {
+      "map": "MAP_A",
+      "x": 5,
+      "y": 23,
+      "toMap": "MAP_A",
+      "toX": 6,
+      "toY": 7,
+      "heading": "HERE",
+      "exitType": "EXIT_HOLE",
+      "toFloorBank": null
+    },
+    {
+      "map": "MAP_A",
+      "x": 21,
+      "y": 21,
+      "toMap": "MAP_A",
+      "toX": 5,
+      "toY": 16,
+      "heading": "HERE",
+      "exitType": "EXIT_HOLE",
+      "toFloorBank": null
+    },
+    {
+      "map": "MAP_A",
+      "x": 22,
+      "y": 21,
+      "toMap": "MAP_A",
+      "toX": 7,
+      "toY": 3,
+      "heading": "HERE",
+      "exitType": "EXIT_HOLE",
+      "toFloorBank": null
+    },
+    {
+      "map": "MAP_A",
+      "x": 21,
+      "y": 22,
+      "toMap": "MAP_A",
+      "toX": 6,
+      "toY": 4,
+      "heading": "HERE",
+      "exitType": "EXIT_HOLE",
+      "toFloorBank": null
+    },
+    {
+      "map": "MAP_A",
+      "x": 23,
+      "y": 25,
+      "toMap": "MAP_A",
+      "toX": 7,
+      "toY": 20,
+      "heading": "HERE",
+      "exitType": "EXIT_HOLE",
+      "toFloorBank": null
+    },
+    {
+      "map": "MAP_A",
+      "x": 24,
+      "y": 24,
+      "toMap": "MAP_A",
+      "toX": 10,
+      "toY": 4,
+      "heading": "HERE",
+      "exitType": "EXIT_HOLE",
+      "toFloorBank": null
+    },
+    {
+      "map": "MAP_A",
+      "x": 22,
+      "y": 25,
+      "toMap": "MAP_A",
+      "toX": 8,
+      "toY": 5,
+      "heading": "HERE",
+      "exitType": "EXIT_HOLE",
+      "toFloorBank": null
+    },
+    {
+      "map": "MAP_B",
+      "x": 3,
+      "y": 2,
+      "toMap": "MAP_A",
+      "toX": 8,
+      "toY": 30,
+      "heading": "UP",
+      "exitType": "EXIT_STAIRS",
+      "toFloorBank": "&bank_floor7"
+    }
+  ],
+  "signs": [],
+  "levers": [
+    {
+      "id": "LEVER_1",
+      "map": "MAP_A",
+      "x": 7,
+      "y": 4,
+      "oneShot": "false",
+      "stuck": "false",
+      "onPull": "on_pulled"
+    },
+    {
+      "id": "LEVER_2",
+      "map": "MAP_A",
+      "x": 9,
+      "y": 4,
+      "oneShot": "false",
+      "stuck": "false",
+      "onPull": "on_pulled"
+    },
+    {
+      "id": "LEVER_3",
+      "map": "MAP_A",
+      "x": 3,
+      "y": 15,
+      "oneShot": "false",
+      "stuck": "false",
+      "onPull": "on_pulled"
+    },
+    {
+      "id": "LEVER_4",
+      "map": "MAP_A",
+      "x": 12,
+      "y": 24,
+      "oneShot": "false",
+      "stuck": "false",
+      "onPull": "on_pulled"
+    }
+  ],
+  "doors": [
+    {
+      "id": "DOOR_1",
+      "map": "MAP_A",
+      "x": 8,
+      "y": 1,
+      "type": "DOOR_NORMAL",
+      "magicKeyUnlock": "false",
+      "startsOpen": "false"
+    },
+    {
+      "id": "DOOR_2",
+      "map": "MAP_B",
+      "x": 3,
+      "y": 2,
+      "type": "DOOR_NEXT_LEVEL",
+      "magicKeyUnlock": "false",
+      "startsOpen": "false"
+    },
+    {
+      "id": "DOOR_3",
+      "map": "MAP_A",
+      "x": 2,
+      "y": 18,
+      "type": "DOOR_NORMAL",
+      "magicKeyUnlock": "false",
+      "startsOpen": "false"
+    },
+    {
+      "id": "DOOR_4",
+      "map": "MAP_A",
+      "x": 12,
+      "y": 19,
+      "type": "DOOR_NORMAL",
+      "magicKeyUnlock": "false",
+      "startsOpen": "false"
+    }
+  ],
+  "sconces": [
+    {
+      "id": "SCONCE_STATIC",
+      "map": "MAP_A",
+      "x": 0,
+      "y": 19,
+      "startsLit": "true",
+      "flameColor": "FLAME_BLUE",
+      "onLit": null
+    },
+    {
+      "id": "SCONCE_STATIC",
+      "map": "MAP_A",
+      "x": 5,
+      "y": 12,
+      "startsLit": "true",
+      "flameColor": "FLAME_BLUE",
+      "onLit": null
+    },
+    {
+      "id": "SCONCE_STATIC",
+      "map": "MAP_A",
+      "x": 14,
+      "y": 19,
+      "startsLit": "true",
+      "flameColor": "FLAME_BLUE",
+      "onLit": null
+    },
+    {
+      "id": "SCONCE_STATIC",
+      "map": "MAP_A",
+      "x": 8,
+      "y": 21,
+      "startsLit": "true",
+      "flameColor": "FLAME_BLUE",
+      "onLit": null
+    },
+    {
+      "id": "SCONCE_STATIC",
+      "map": "MAP_A",
+      "x": 19,
+      "y": 25,
+      "startsLit": "true",
+      "flameColor": "FLAME_BLUE",
+      "onLit": null
+    },
+    {
+      "id": "SCONCE_STATIC",
+      "map": "MAP_A",
+      "x": 22,
+      "y": 17,
+      "startsLit": "true",
+      "flameColor": "FLAME_BLUE",
+      "onLit": null
+    },
+    {
+      "id": "SCONCE_STATIC",
+      "map": "MAP_A",
+      "x": 24,
+      "y": 3,
+      "startsLit": "true",
+      "flameColor": "FLAME_BLUE",
+      "onLit": null
+    },
+    {
+      "id": "SCONCE_STATIC",
+      "map": "MAP_A",
+      "x": 28,
+      "y": 8,
+      "startsLit": "true",
+      "flameColor": "FLAME_BLUE",
+      "onLit": null
+    },
+    {
+      "id": "SCONCE_STATIC",
+      "map": "MAP_A",
+      "x": 4,
+      "y": 5,
+      "startsLit": "true",
+      "flameColor": "FLAME_BLUE",
+      "onLit": null
+    },
+    {
+      "id": "SCONCE_STATIC",
+      "map": "MAP_A",
+      "x": 12,
+      "y": 5,
+      "startsLit": "true",
+      "flameColor": "FLAME_BLUE",
+      "onLit": null
+    },
+    {
+      "id": "SCONCE_STATIC",
+      "map": "MAP_B",
+      "x": 2,
+      "y": 2,
+      "startsLit": "true",
+      "flameColor": "FLAME_BLUE",
+      "onLit": null
+    },
+    {
+      "id": "SCONCE_STATIC",
+      "map": "MAP_B",
+      "x": 4,
+      "y": 2,
+      "startsLit": "true",
+      "flameColor": "FLAME_BLUE",
+      "onLit": null
+    }
+  ],
+  "npcs": [
+    {
+      "id": "NPC_1",
+      "map": "MAP_B",
+      "x": 3,
+      "y": 4,
+      "monsterType": "MONSTER_MINDFLAYER",
+      "powerTier": "S_TIER",
+      "onAction": "on_npc_action"
+    },
+    {
+      "id": "NPC_2",
+      "map": "MAP_A",
+      "x": 23,
+      "y": 4,
+      "monsterType": "MONSTER_WILL_O_WISP",
+      "powerTier": "A_TIER",
+      "onAction": "on_npc_action"
+    }
+  ]
+}

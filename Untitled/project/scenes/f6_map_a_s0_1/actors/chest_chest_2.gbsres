@@ -1,0 +1,42 @@
+{
+  "_resourceType": "actor",
+  "_index": 0,
+  "id": "7fee047d-c64d-4dc3-8fea-a6a59e341de1",
+  "symbol": "actor_chest_chest_2",
+  "prefabId": "",
+  "name": "CHEST_CHEST_2",
+  "x": 7,
+  "y": 7,
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "11b5452b-187c-43a3-afb1-a1f4f74ffda2",
+  "paletteId": "",
+  "direction": "down",
+  "moveSpeed": 1,
+  "animSpeed": 15,
+  "isPinned": false,
+  "persistent": false,
+  "collisionGroup": "",
+  "prefabScriptOverrides": {},
+  "script": [
+    {
+      "id": "3b414847-1b2b-4298-a3fe-af58adede207",
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": "Chest opened."
+      }
+    },
+    {
+      "id": "ef49a0b1-172d-446f-8fb3-a4c100ddc690",
+      "command": "EVENT_COMMENT",
+      "args": {
+        "text": "TODO callback: chest_add_magic_key"
+      }
+    }
+  ],
+  "startScript": [],
+  "updateScript": [],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": []
+}

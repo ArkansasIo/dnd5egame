@@ -1,0 +1,35 @@
+{
+  "_resourceType": "actor",
+  "_index": 6,
+  "id": "202b22f8-a914-4855-96bc-c2f6ed47637e",
+  "symbol": "actor_sconce_sconce_4",
+  "prefabId": "",
+  "name": "SCONCE_SCONCE_4",
+  "x": 3,
+  "y": 9,
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "11b5452b-187c-43a3-afb1-a1f4f74ffda2",
+  "paletteId": "",
+  "direction": "down",
+  "moveSpeed": 1,
+  "animSpeed": 15,
+  "isPinned": false,
+  "persistent": false,
+  "collisionGroup": "",
+  "prefabScriptOverrides": {},
+  "script": [
+    {
+      "id": "24967cd1-5af9-4698-ac1b-a80bb5d4055a",
+      "command": "EVENT_COMMENT",
+      "args": {
+        "text": "TODO callback: on_lit"
+      }
+    }
+  ],
+  "startScript": [],
+  "updateScript": [],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": []
+}

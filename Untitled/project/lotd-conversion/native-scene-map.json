@@ -1,0 +1,267 @@
+{
+  "generatedAt": "2026-02-27T04:32:51.872Z",
+  "sceneCount": 37,
+  "startSceneScreenId": "F1_MAP_A_S0_0",
+  "startSceneId": "bbe3d056-50a3-45e3-a948-e49cc0f4d06d",
+  "sceneIdMap": [
+    {
+      "screenId": "F1_MAP_A_S0_0",
+      "sceneId": "bbe3d056-50a3-45e3-a948-e49cc0f4d06d",
+      "folder": "f1_map_a_s0_0",
+      "name": "F1_MAP_A_S0_0",
+      "symbol": "scene_f1_map_a_s0_0"
+    },
+    {
+      "screenId": "F1_MAP_A_S0_1",
+      "sceneId": "ee0273dc-7cae-4d90-8609-0daeb8e157e4",
+      "folder": "f1_map_a_s0_1",
+      "name": "F1_MAP_A_S0_1",
+      "symbol": "scene_f1_map_a_s0_1"
+    },
+    {
+      "screenId": "F1_MAP_A_S1_0",
+      "sceneId": "fbf3a430-0378-47fd-8d3a-440c3c3b9145",
+      "folder": "f1_map_a_s1_0",
+      "name": "F1_MAP_A_S1_0",
+      "symbol": "scene_f1_map_a_s1_0"
+    },
+    {
+      "screenId": "F1_MAP_A_S1_1",
+      "sceneId": "edf17507-4b0d-4885-a6bd-faaa80898506",
+      "folder": "f1_map_a_s1_1",
+      "name": "F1_MAP_A_S1_1",
+      "symbol": "scene_f1_map_a_s1_1"
+    },
+    {
+      "screenId": "F2_MAP_A_S0_0",
+      "sceneId": "1abf2bdb-1420-4139-a092-ae554f0275ae",
+      "folder": "f2_map_a_s0_0",
+      "name": "F2_MAP_A_S0_0",
+      "symbol": "scene_f2_map_a_s0_0"
+    },
+    {
+      "screenId": "F2_MAP_A_S0_1",
+      "sceneId": "6287082f-7888-4949-a9de-7fbaf7b99747",
+      "folder": "f2_map_a_s0_1",
+      "name": "F2_MAP_A_S0_1",
+      "symbol": "scene_f2_map_a_s0_1"
+    },
+    {
+      "screenId": "F2_MAP_A_S1_0",
+      "sceneId": "3695bf8e-13ed-432b-a0a8-992c253e01b5",
+      "folder": "f2_map_a_s1_0",
+      "name": "F2_MAP_A_S1_0",
+      "symbol": "scene_f2_map_a_s1_0"
+    },
+    {
+      "screenId": "F2_MAP_A_S1_1",
+      "sceneId": "0ad6cb1e-85a3-4b86-b067-1f0d27f0d79d",
+      "folder": "f2_map_a_s1_1",
+      "name": "F2_MAP_A_S1_1",
+      "symbol": "scene_f2_map_a_s1_1"
+    },
+    {
+      "screenId": "F2_MAP_B_S0_0",
+      "sceneId": "1345da8b-bde3-4590-9f21-281defd083f5",
+      "folder": "f2_map_b_s0_0",
+      "name": "F2_MAP_B_S0_0",
+      "symbol": "scene_f2_map_b_s0_0"
+    },
+    {
+      "screenId": "F2_MAP_B_S1_0",
+      "sceneId": "040a96f1-82f8-49c8-b717-b7044c364f73",
+      "folder": "f2_map_b_s1_0",
+      "name": "F2_MAP_B_S1_0",
+      "symbol": "scene_f2_map_b_s1_0"
+    },
+    {
+      "screenId": "F3_MAP_A_S0_0",
+      "sceneId": "780ecfe9-04ce-465e-8c57-98a8fde7fb29",
+      "folder": "f3_map_a_s0_0",
+      "name": "F3_MAP_A_S0_0",
+      "symbol": "scene_f3_map_a_s0_0"
+    },
+    {
+      "screenId": "F3_MAP_A_S0_1",
+      "sceneId": "60896e4d-f55f-4d90-90ea-9de76a7d0dc2",
+      "folder": "f3_map_a_s0_1",
+      "name": "F3_MAP_A_S0_1",
+      "symbol": "scene_f3_map_a_s0_1"
+    },
+    {
+      "screenId": "F3_MAP_A_S1_0",
+      "sceneId": "1b9bef93-f91d-481c-96e9-ac09e157bf47",
+      "folder": "f3_map_a_s1_0",
+      "name": "F3_MAP_A_S1_0",
+      "symbol": "scene_f3_map_a_s1_0"
+    },
+    {
+      "screenId": "F3_MAP_A_S1_1",
+      "sceneId": "ea49d642-2461-4e00-8f5c-5b38720988b9",
+      "folder": "f3_map_a_s1_1",
+      "name": "F3_MAP_A_S1_1",
+      "symbol": "scene_f3_map_a_s1_1"
+    },
+    {
+      "screenId": "F4_MAP_A_S0_0",
+      "sceneId": "95b6effc-102b-4636-8e23-3632d18a13db",
+      "folder": "f4_map_a_s0_0",
+      "name": "F4_MAP_A_S0_0",
+      "symbol": "scene_f4_map_a_s0_0"
+    },
+    {
+      "screenId": "F4_MAP_A_S0_1",
+      "sceneId": "053bd8d7-1db4-412b-b6fa-06d32c2eadf8",
+      "folder": "f4_map_a_s0_1",
+      "name": "F4_MAP_A_S0_1",
+      "symbol": "scene_f4_map_a_s0_1"
+    },
+    {
+      "screenId": "F4_MAP_A_S1_0",
+      "sceneId": "f0b3001b-5766-4c2b-af86-cbaf874c70fe",
+      "folder": "f4_map_a_s1_0",
+      "name": "F4_MAP_A_S1_0",
+      "symbol": "scene_f4_map_a_s1_0"
+    },
+    {
+      "screenId": "F4_MAP_A_S1_1",
+      "sceneId": "182f6c2d-9f54-442d-9be0-20874494f307",
+      "folder": "f4_map_a_s1_1",
+      "name": "F4_MAP_A_S1_1",
+      "symbol": "scene_f4_map_a_s1_1"
+    },
+    {
+      "screenId": "F5_MAP_A_S0_0",
+      "sceneId": "975030ff-8972-4f96-8207-4d1515df0b00",
+      "folder": "f5_map_a_s0_0",
+      "name": "F5_MAP_A_S0_0",
+      "symbol": "scene_f5_map_a_s0_0"
+    },
+    {
+      "screenId": "F5_MAP_A_S0_1",
+      "sceneId": "b35c011f-00e4-4583-90b4-5a8b5ddf9854",
+      "folder": "f5_map_a_s0_1",
+      "name": "F5_MAP_A_S0_1",
+      "symbol": "scene_f5_map_a_s0_1"
+    },
+    {
+      "screenId": "F5_MAP_A_S1_0",
+      "sceneId": "5ded2f7b-5e58-4ad7-addb-e95bd1386b4b",
+      "folder": "f5_map_a_s1_0",
+      "name": "F5_MAP_A_S1_0",
+      "symbol": "scene_f5_map_a_s1_0"
+    },
+    {
+      "screenId": "F5_MAP_A_S1_1",
+      "sceneId": "266f4e6c-966f-4431-9d50-f99d4641927f",
+      "folder": "f5_map_a_s1_1",
+      "name": "F5_MAP_A_S1_1",
+      "symbol": "scene_f5_map_a_s1_1"
+    },
+    {
+      "screenId": "F5_MAP_B_S0_0",
+      "sceneId": "007b894e-87f5-4531-bfbb-b47be1d266cb",
+      "folder": "f5_map_b_s0_0",
+      "name": "F5_MAP_B_S0_0",
+      "symbol": "scene_f5_map_b_s0_0"
+    },
+    {
+      "screenId": "F5_MAP_B_S1_0",
+      "sceneId": "1d4ddbce-549b-4dc1-a4e5-5b0f081efd6a",
+      "folder": "f5_map_b_s1_0",
+      "name": "F5_MAP_B_S1_0",
+      "symbol": "scene_f5_map_b_s1_0"
+    },
+    {
+      "screenId": "F6_MAP_A_S0_0",
+      "sceneId": "4bfc13d9-bbf3-48cc-b361-9ad408fc9e43",
+      "folder": "f6_map_a_s0_0",
+      "name": "F6_MAP_A_S0_0",
+      "symbol": "scene_f6_map_a_s0_0"
+    },
+    {
+      "screenId": "F6_MAP_A_S0_1",
+      "sceneId": "32bbf541-3ad7-47e2-838b-d7dfb7fff3b9",
+      "folder": "f6_map_a_s0_1",
+      "name": "F6_MAP_A_S0_1",
+      "symbol": "scene_f6_map_a_s0_1"
+    },
+    {
+      "screenId": "F6_MAP_A_S1_0",
+      "sceneId": "ceb84787-ba84-43b1-8985-de8a2ceea24e",
+      "folder": "f6_map_a_s1_0",
+      "name": "F6_MAP_A_S1_0",
+      "symbol": "scene_f6_map_a_s1_0"
+    },
+    {
+      "screenId": "F6_MAP_A_S1_1",
+      "sceneId": "4844a016-4af5-42df-9617-4c1ef4a17241",
+      "folder": "f6_map_a_s1_1",
+      "name": "F6_MAP_A_S1_1",
+      "symbol": "scene_f6_map_a_s1_1"
+    },
+    {
+      "screenId": "F6_MAP_B_S0_0",
+      "sceneId": "f1f4755e-9272-4966-8de2-63544faac9a4",
+      "folder": "f6_map_b_s0_0",
+      "name": "F6_MAP_B_S0_0",
+      "symbol": "scene_f6_map_b_s0_0"
+    },
+    {
+      "screenId": "F7_MAP_A_S0_0",
+      "sceneId": "8617a2e9-8b8e-4b6b-8c50-5fd6b90e96da",
+      "folder": "f7_map_a_s0_0",
+      "name": "F7_MAP_A_S0_0",
+      "symbol": "scene_f7_map_a_s0_0"
+    },
+    {
+      "screenId": "F7_MAP_A_S0_1",
+      "sceneId": "608553dc-66e8-42e8-b391-ca0f7e0a8d92",
+      "folder": "f7_map_a_s0_1",
+      "name": "F7_MAP_A_S0_1",
+      "symbol": "scene_f7_map_a_s0_1"
+    },
+    {
+      "screenId": "F7_MAP_A_S1_0",
+      "sceneId": "73df74b7-888c-4ec0-af5e-52ee239b0de1",
+      "folder": "f7_map_a_s1_0",
+      "name": "F7_MAP_A_S1_0",
+      "symbol": "scene_f7_map_a_s1_0"
+    },
+    {
+      "screenId": "F7_MAP_A_S1_1",
+      "sceneId": "a2a83392-2e6f-4686-99bb-45aedb44ec43",
+      "folder": "f7_map_a_s1_1",
+      "name": "F7_MAP_A_S1_1",
+      "symbol": "scene_f7_map_a_s1_1"
+    },
+    {
+      "screenId": "F8_MAP_A_S0_0",
+      "sceneId": "6d2b6739-aac6-454e-801b-019308ede23f",
+      "folder": "f8_map_a_s0_0",
+      "name": "F8_MAP_A_S0_0",
+      "symbol": "scene_f8_map_a_s0_0"
+    },
+    {
+      "screenId": "F8_MAP_A_S0_1",
+      "sceneId": "2f8a21bd-d0e6-420a-bdd2-b765a50839c5",
+      "folder": "f8_map_a_s0_1",
+      "name": "F8_MAP_A_S0_1",
+      "symbol": "scene_f8_map_a_s0_1"
+    },
+    {
+      "screenId": "F8_MAP_A_S1_0",
+      "sceneId": "6b000752-f8b4-468b-a198-8acde102248c",
+      "folder": "f8_map_a_s1_0",
+      "name": "F8_MAP_A_S1_0",
+      "symbol": "scene_f8_map_a_s1_0"
+    },
+    {
+      "screenId": "F8_MAP_A_S1_1",
+      "sceneId": "1ccd6070-1832-41ff-a84f-79fbb400d7c9",
+      "folder": "f8_map_a_s1_1",
+      "name": "F8_MAP_A_S1_1",
+      "symbol": "scene_f8_map_a_s1_1"
+    }
+  ]
+}

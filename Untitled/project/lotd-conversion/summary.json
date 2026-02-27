@@ -1,0 +1,94 @@
+{
+  "generatedAt": "2026-02-27T04:11:25.547Z",
+  "floorCount": 8,
+  "floors": [
+    {
+      "floor": 1,
+      "maps": 1,
+      "chests": 5,
+      "exits": 11,
+      "signs": 5,
+      "levers": 0,
+      "doors": 4,
+      "sconces": 11,
+      "npcs": 1
+    },
+    {
+      "floor": 2,
+      "maps": 2,
+      "chests": 5,
+      "exits": 15,
+      "signs": 2,
+      "levers": 4,
+      "doors": 9,
+      "sconces": 15,
+      "npcs": 2
+    },
+    {
+      "floor": 3,
+      "maps": 1,
+      "chests": 5,
+      "exits": 11,
+      "signs": 1,
+      "levers": 1,
+      "doors": 3,
+      "sconces": 14,
+      "npcs": 2
+    },
+    {
+      "floor": 4,
+      "maps": 1,
+      "chests": 6,
+      "exits": 13,
+      "signs": 0,
+      "levers": 3,
+      "doors": 4,
+      "sconces": 13,
+      "npcs": 2
+    },
+    {
+      "floor": 5,
+      "maps": 2,
+      "chests": 7,
+      "exits": 7,
+      "signs": 2,
+      "levers": 3,
+      "doors": 3,
+      "sconces": 21,
+      "npcs": 2
+    },
+    {
+      "floor": 6,
+      "maps": 2,
+      "chests": 8,
+      "exits": 17,
+      "signs": 0,
+      "levers": 4,
+      "doors": 4,
+      "sconces": 12,
+      "npcs": 2
+    },
+    {
+      "floor": 7,
+      "maps": 1,
+      "chests": 8,
+      "exits": 13,
+      "signs": 1,
+      "levers": 2,
+      "doors": 8,
+      "sconces": 18,
+      "npcs": 2
+    },
+    {
+      "floor": 8,
+      "maps": 1,
+      "chests": 8,
+      "exits": 2,
+      "signs": 0,
+      "levers": 0,
+      "doors": 2,
+      "sconces": 11,
+      "npcs": 2
+    }
+  ]
+}

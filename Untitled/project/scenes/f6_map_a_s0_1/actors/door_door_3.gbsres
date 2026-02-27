@@ -1,0 +1,35 @@
+{
+  "_resourceType": "actor",
+  "_index": 2,
+  "id": "bc24f0eb-d7d8-4388-8728-fc8d344ceb2a",
+  "symbol": "actor_door_door_3",
+  "prefabId": "",
+  "name": "DOOR_DOOR_3",
+  "x": 2,
+  "y": 0,
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "11b5452b-187c-43a3-afb1-a1f4f74ffda2",
+  "paletteId": "",
+  "direction": "down",
+  "moveSpeed": 1,
+  "animSpeed": 15,
+  "isPinned": false,
+  "persistent": false,
+  "collisionGroup": "",
+  "prefabScriptOverrides": {},
+  "script": [
+    {
+      "id": "d9bf77d8-81ec-4d3a-86fb-fc7248e796e6",
+      "command": "EVENT_COMMENT",
+      "args": {
+        "text": "Door type: DOOR_NORMAL"
+      }
+    }
+  ],
+  "startScript": [],
+  "updateScript": [],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": []
+}

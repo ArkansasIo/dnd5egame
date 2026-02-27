@@ -1,0 +1,35 @@
+{
+  "_resourceType": "actor",
+  "_index": 0,
+  "id": "d17a937e-0380-4119-b03a-7c0e93c9cd25",
+  "symbol": "actor_sign_10_19",
+  "prefabId": "",
+  "name": "SIGN_10_19",
+  "x": 10,
+  "y": 1,
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "11b5452b-187c-43a3-afb1-a1f4f74ffda2",
+  "paletteId": "",
+  "direction": "down",
+  "moveSpeed": 1,
+  "animSpeed": 15,
+  "isPinned": false,
+  "persistent": false,
+  "collisionGroup": "",
+  "prefabScriptOverrides": {},
+  "script": [
+    {
+      "id": "28de27cb-6bbf-4900-95a2-808bb10a3152",
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": "str_floor2_sign_levers"
+      }
+    }
+  ],
+  "startScript": [],
+  "updateScript": [],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": []
+}

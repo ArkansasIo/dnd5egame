@@ -1,0 +1,959 @@
+{
+  "id": "F2_MAP_B",
+  "name": "Floor 2 MAP_B",
+  "floor": 2,
+  "mapId": "MAP_B",
+  "sourceTilemap": "res/maps/floor2_v2_b.tilemap",
+  "width": 32,
+  "height": 16,
+  "defaultStart": {
+    "x": 1,
+    "y": 1
+  },
+  "collisions": [
+    [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1
+    ],
+    [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  ],
+  "actors": [
+    {
+      "type": "CHEST",
+      "id": "CHEST_3",
+      "x": 23,
+      "y": 5,
+      "script": [
+        {
+          "cmd": "IF_VARIABLE_FALSE",
+          "variable": "chest_open_f2_chest_3"
+        },
+        {
+          "cmd": "SET_VARIABLE_TRUE",
+          "variable": "chest_open_f2_chest_3"
+        },
+        {
+          "cmd": "TODO_CALLBACK",
+          "callback": "chest_add_magic_key",
+          "note": "Implement callback with equivalent GB Studio custom events"
+        },
+        {
+          "cmd": "TEXT",
+          "text": "Chest opened."
+        },
+        {
+          "cmd": "END_IF"
+        }
+      ]
+    },
+    {
+      "type": "CHEST",
+      "id": "CHEST_4",
+      "x": 25,
+      "y": 5,
+      "script": [
+        {
+          "cmd": "IF_VARIABLE_FALSE",
+          "variable": "chest_open_f2_chest_4"
+        },
+        {
+          "cmd": "SET_VARIABLE_TRUE",
+          "variable": "chest_open_f2_chest_4"
+        },
+        {
+          "cmd": "TODO_CALLBACK",
+          "callback": "chest_add_magic_key",
+          "note": "Implement callback with equivalent GB Studio custom events"
+        },
+        {
+          "cmd": "TEXT",
+          "text": "Chest opened."
+        },
+        {
+          "cmd": "END_IF"
+        }
+      ]
+    },
+    {
+      "type": "CHEST",
+      "id": "CHEST_5",
+      "x": 29,
+      "y": 3,
+      "script": [
+        {
+          "cmd": "IF_VARIABLE_FALSE",
+          "variable": "chest_open_f2_chest_5"
+        },
+        {
+          "cmd": "SET_VARIABLE_TRUE",
+          "variable": "chest_open_f2_chest_5"
+        },
+        {
+          "cmd": "TODO_ITEM_GRANT",
+          "itemSource": "chest_item_1pot",
+          "note": "Grant item(s) using inventory variable model"
+        },
+        {
+          "cmd": "TEXT",
+          "textRef": "str_chest_item_1pots"
+        },
+        {
+          "cmd": "END_IF"
+        }
+      ]
+    },
+    {
+      "type": "LEVER",
+      "id": "LEVER_2",
+      "x": 2,
+      "y": 6,
+      "script": [
+        {
+          "cmd": "TOGGLE_VARIABLE",
+          "variable": "lever_on_f2_lever_2"
+        },
+        {
+          "cmd": "TODO_CALLBACK",
+          "callback": "on_pulled",
+          "note": "Apply linked door/sconce changes"
+        }
+      ]
+    },
+    {
+      "type": "LEVER",
+      "id": "LEVER_3",
+      "x": 10,
+      "y": 6,
+      "script": [
+        {
+          "cmd": "TOGGLE_VARIABLE",
+          "variable": "lever_on_f2_lever_3"
+        },
+        {
+          "cmd": "TODO_CALLBACK",
+          "callback": "on_pulled",
+          "note": "Apply linked door/sconce changes"
+        }
+      ]
+    },
+    {
+      "type": "LEVER",
+      "id": "LEVER_4",
+      "x": 24,
+      "y": 5,
+      "script": [
+        {
+          "cmd": "TOGGLE_VARIABLE",
+          "variable": "lever_on_f2_lever_4"
+        },
+        {
+          "cmd": "TODO_CALLBACK",
+          "callback": "on_pulled",
+          "note": "Apply linked door/sconce changes"
+        }
+      ]
+    },
+    {
+      "type": "DOOR",
+      "id": "DOOR_5",
+      "x": 5,
+      "y": 11,
+      "script": [
+        {
+          "cmd": "SET_VARIABLE_TRUE",
+          "variable": "door_open_f2_door_5"
+        },
+        {
+          "cmd": "TODO_DOOR_INTERACT",
+          "doorType": "DOOR_STAIRS_UP",
+          "magicKeyUnlock": false,
+          "note": "Use trigger/interaction checks and variables for door state"
+        }
+      ]
+    },
+    {
+      "type": "DOOR",
+      "id": "DOOR_7",
+      "x": 7,
+      "y": 11,
+      "script": [
+        {
+          "cmd": "TODO_DOOR_INTERACT",
+          "doorType": "DOOR_STAIRS_UP",
+          "magicKeyUnlock": false,
+          "note": "Use trigger/interaction checks and variables for door state"
+        }
+      ]
+    },
+    {
+      "type": "DOOR",
+      "id": "DOOR_8",
+      "x": 6,
+      "y": 2,
+      "script": [
+        {
+          "cmd": "TODO_DOOR_INTERACT",
+          "doorType": "DOOR_NORMAL",
+          "magicKeyUnlock": false,
+          "note": "Use trigger/interaction checks and variables for door state"
+        }
+      ]
+    },
+    {
+      "type": "SCONCE",
+      "id": "SCONCE_STATIC",
+      "x": 10,
+      "y": 2,
+      "flameColor": "FLAME_BLUE",
+      "startsLit": true,
+      "script": [
+        {
+          "cmd": "SET_VARIABLE_TRUE",
+          "variable": "sconce_lit_f2_sconce_static_10_2",
+          "when": "ON_LIGHT"
+        },
+        {
+          "cmd": "TODO_CALLBACK",
+          "callback": null,
+          "note": "Handle special on_lit puzzle logic"
+        }
+      ]
+    },
+    {
+      "type": "SCONCE",
+      "id": "SCONCE_STATIC",
+      "x": 13,
+      "y": 8,
+      "flameColor": "FLAME_BLUE",
+      "startsLit": true,
+      "script": [
+        {
+          "cmd": "SET_VARIABLE_TRUE",
+          "variable": "sconce_lit_f2_sconce_static_13_8",
+          "when": "ON_LIGHT"
+        },
+        {
+          "cmd": "TODO_CALLBACK",
+          "callback": null,
+          "note": "Handle special on_lit puzzle logic"
+        }
+      ]
+    },
+    {
+      "type": "SCONCE",
+      "id": "SCONCE_STATIC",
+      "x": 29,
+      "y": 1,
+      "flameColor": "FLAME_BLUE",
+      "startsLit": true,
+      "script": [
+        {
+          "cmd": "SET_VARIABLE_TRUE",
+          "variable": "sconce_lit_f2_sconce_static_29_1",
+          "when": "ON_LIGHT"
+        },
+        {
+          "cmd": "TODO_CALLBACK",
+          "callback": null,
+          "note": "Handle special on_lit puzzle logic"
+        }
+      ]
+    },
+    {
+      "type": "SCONCE",
+      "id": "SCONCE_1",
+      "x": 5,
+      "y": 1,
+      "flameColor": "FLAME_GREEN",
+      "startsLit": false,
+      "script": [
+        {
+          "cmd": "SET_VARIABLE_TRUE",
+          "variable": "sconce_lit_f2_sconce_1_5_1",
+          "when": "ON_LIGHT"
+        },
+        {
+          "cmd": "TODO_CALLBACK",
+          "callback": null,
+          "note": "Handle special on_lit puzzle logic"
+        }
+      ]
+    },
+    {
+      "type": "SCONCE",
+      "id": "SCONCE_2",
+      "x": 7,
+      "y": 1,
+      "flameColor": "FLAME_GREEN",
+      "startsLit": false,
+      "script": [
+        {
+          "cmd": "SET_VARIABLE_TRUE",
+          "variable": "sconce_lit_f2_sconce_2_7_1",
+          "when": "ON_LIGHT"
+        },
+        {
+          "cmd": "TODO_CALLBACK",
+          "callback": null,
+          "note": "Handle special on_lit puzzle logic"
+        }
+      ]
+    },
+    {
+      "type": "SCONCE",
+      "id": "SCONCE_3",
+      "x": 2,
+      "y": 5,
+      "flameColor": "FLAME_GREEN",
+      "startsLit": false,
+      "script": [
+        {
+          "cmd": "SET_VARIABLE_TRUE",
+          "variable": "sconce_lit_f2_sconce_3_2_5",
+          "when": "ON_LIGHT"
+        },
+        {
+          "cmd": "TODO_CALLBACK",
+          "callback": null,
+          "note": "Handle special on_lit puzzle logic"
+        }
+      ]
+    },
+    {
+      "type": "SCONCE",
+      "id": "SCONCE_4",
+      "x": 10,
+      "y": 5,
+      "flameColor": "FLAME_GREEN",
+      "startsLit": false,
+      "script": [
+        {
+          "cmd": "SET_VARIABLE_TRUE",
+          "variable": "sconce_lit_f2_sconce_4_10_5",
+          "when": "ON_LIGHT"
+        },
+        {
+          "cmd": "TODO_CALLBACK",
+          "callback": null,
+          "note": "Handle special on_lit puzzle logic"
+        }
+      ]
+    }
+  ],
+  "triggers": [
+    {
+      "type": "EXIT",
+      "x": 14,
+      "y": 8,
+      "script": [
+        {
+          "cmd": "SWITCH_SCENE",
+          "toScene": "F2_MAP_A",
+          "toX": 18,
+          "toY": 16,
+          "direction": "DOWN",
+          "fade": "EXIT_STAIRS"
+        }
+      ]
+    },
+    {
+      "type": "EXIT",
+      "x": 5,
+      "y": 11,
+      "script": [
+        {
+          "cmd": "SWITCH_SCENE",
+          "toScene": "F2_MAP_A",
+          "toX": 9,
+          "toY": 19,
+          "direction": "DOWN",
+          "fade": "EXIT_STAIRS"
+        }
+      ]
+    },
+    {
+      "type": "EXIT",
+      "x": 7,
+      "y": 11,
+      "script": [
+        {
+          "cmd": "SWITCH_SCENE",
+          "toScene": "F2_MAP_A",
+          "toX": 11,
+          "toY": 19,
+          "direction": "DOWN",
+          "fade": "EXIT_STAIRS"
+        }
+      ]
+    },
+    {
+      "type": "EXIT",
+      "x": 6,
+      "y": 2,
+      "script": [
+        {
+          "cmd": "SWITCH_SCENE",
+          "toScene": "F2_MAP_B",
+          "toX": 24,
+          "toY": 8,
+          "direction": "UP",
+          "fade": "EXIT_STAIRS"
+        }
+      ]
+    },
+    {
+      "type": "EXIT",
+      "x": 24,
+      "y": 8,
+      "script": [
+        {
+          "cmd": "SWITCH_SCENE",
+          "toScene": "F2_MAP_B",
+          "toX": 6,
+          "toY": 2,
+          "direction": "DOWN",
+          "fade": "EXIT_STAIRS"
+        }
+      ]
+    }
+  ]
+}

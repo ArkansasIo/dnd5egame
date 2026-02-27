@@ -1,0 +1,23 @@
+{
+  "_resourceType": "scene",
+  "_index": 25,
+  "id": "ceb84787-ba84-43b1-8985-de8a2ceea24e",
+  "type": "TOPDOWN",
+  "name": "F6_MAP_A_S1_0",
+  "symbol": "scene_f6_map_a_s1_0",
+  "notes": "",
+  "x": 21,
+  "y": 15,
+  "width": 20,
+  "height": 18,
+  "backgroundId": "1e5f9d6a-bdbc-43e6-8c34-22f5bb5dea05",
+  "tilesetId": "",
+  "paletteIds": [],
+  "spritePaletteIds": [],
+  "autoFadeSpeed": 1,
+  "script": [],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": [],
+  "collisions": "0152+003+0111+003+01!003+01e+00!013+00!01f+00!013+00!01c+004+013+00!01c+00!016+004+0113+00!0195+"
+}

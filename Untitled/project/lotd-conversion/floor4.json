@@ -1,0 +1,437 @@
+{
+  "sourceFile": "src/floor4.c",
+  "floorNumber": 4,
+  "id": "99",
+  "defaultX": 24,
+  "defaultY": 30,
+  "maps": [
+    {
+      "id": "MAP_A",
+      "bank": "BANK_16",
+      "dataSymbol": "floor_four_data",
+      "width": 32,
+      "height": 32,
+      "sourceTilemap": "res/maps/floor4.tilemap"
+    }
+  ],
+  "chests": [
+    {
+      "id": "CHEST_1",
+      "map": "MAP_A",
+      "x": 12,
+      "y": 28,
+      "locked": "false",
+      "magicKeyUnlock": "false",
+      "openMessage": "str_chest_item_1pots",
+      "items": "chest_item_1pot",
+      "onOpen": null
+    },
+    {
+      "id": "CHEST_2",
+      "map": "MAP_A",
+      "x": 3,
+      "y": 28,
+      "locked": "false",
+      "magicKeyUnlock": "false",
+      "openMessage": "str_chest_item_1eths",
+      "items": "chest_item_1eth",
+      "onOpen": null
+    },
+    {
+      "id": "CHEST_3",
+      "map": "MAP_A",
+      "x": 2,
+      "y": 13,
+      "locked": "false",
+      "magicKeyUnlock": "false",
+      "openMessage": "NULL",
+      "items": "NULL",
+      "onOpen": "chest_add_magic_key"
+    },
+    {
+      "id": "CHEST_4",
+      "map": "MAP_A",
+      "x": 18,
+      "y": 13,
+      "locked": "false",
+      "magicKeyUnlock": "false",
+      "openMessage": "str_chest_item_1eth",
+      "items": "chest_item_1eth",
+      "onOpen": null
+    },
+    {
+      "id": "CHEST_5",
+      "map": "MAP_A",
+      "x": 18,
+      "y": 3,
+      "locked": "true",
+      "magicKeyUnlock": "true",
+      "openMessage": "str_chest_item_regen_pot",
+      "items": "chest_item_regen_pot",
+      "onOpen": null
+    },
+    {
+      "id": "CHEST_6",
+      "map": "MAP_A",
+      "x": 20,
+      "y": 3,
+      "locked": "true",
+      "magicKeyUnlock": "true",
+      "openMessage": "str_chest_item_haste_pot",
+      "items": "chest_item_haste_pot",
+      "onOpen": null
+    }
+  ],
+  "exits": [
+    {
+      "map": "MAP_A",
+      "x": 28,
+      "y": 27,
+      "toMap": "MAP_A",
+      "toX": 28,
+      "toY": 23,
+      "heading": "UP",
+      "exitType": "EXIT_STAIRS",
+      "toFloorBank": null
+    },
+    {
+      "map": "MAP_A",
+      "x": 28,
+      "y": 23,
+      "toMap": "MAP_A",
+      "toX": 28,
+      "toY": 27,
+      "heading": "DOWN",
+      "exitType": "EXIT_STAIRS",
+      "toFloorBank": null
+    },
+    {
+      "map": "MAP_A",
+      "x": 19,
+      "y": 27,
+      "toMap": "MAP_A",
+      "toX": 5,
+      "toY": 9,
+      "heading": "DOWN",
+      "exitType": "EXIT_STAIRS",
+      "toFloorBank": null
+    },
+    {
+      "map": "MAP_A",
+      "x": 5,
+      "y": 9,
+      "toMap": "MAP_A",
+      "toX": 19,
+      "toY": 27,
+      "heading": "DOWN",
+      "exitType": "EXIT_STAIRS",
+      "toFloorBank": null
+    },
+    {
+      "map": "MAP_A",
+      "x": 1,
+      "y": 8,
+      "toMap": "MAP_A",
+      "toX": 1,
+      "toY": 5,
+      "heading": "UP",
+      "exitType": "EXIT_STAIRS",
+      "toFloorBank": null
+    },
+    {
+      "map": "MAP_A",
+      "x": 1,
+      "y": 5,
+      "toMap": "MAP_A",
+      "toX": 1,
+      "toY": 8,
+      "heading": "DOWN",
+      "exitType": "EXIT_STAIRS",
+      "toFloorBank": null
+    },
+    {
+      "map": "MAP_A",
+      "x": 20,
+      "y": 27,
+      "toMap": "MAP_A",
+      "toX": 10,
+      "toY": 12,
+      "heading": "UP",
+      "exitType": "EXIT_STAIRS",
+      "toFloorBank": null
+    },
+    {
+      "map": "MAP_A",
+      "x": 10,
+      "y": 12,
+      "toMap": "MAP_A",
+      "toX": 20,
+      "toY": 27,
+      "heading": "DOWN",
+      "exitType": "EXIT_STAIRS",
+      "toFloorBank": null
+    },
+    {
+      "map": "MAP_A",
+      "x": 21,
+      "y": 27,
+      "toMap": "MAP_A",
+      "toX": 15,
+      "toY": 9,
+      "heading": "DOWN",
+      "exitType": "EXIT_STAIRS",
+      "toFloorBank": null
+    },
+    {
+      "map": "MAP_A",
+      "x": 15,
+      "y": 9,
+      "toMap": "MAP_A",
+      "toX": 21,
+      "toY": 27,
+      "heading": "DOWN",
+      "exitType": "EXIT_STAIRS",
+      "toFloorBank": null
+    },
+    {
+      "map": "MAP_A",
+      "x": 19,
+      "y": 8,
+      "toMap": "MAP_A",
+      "toX": 19,
+      "toY": 5,
+      "heading": "UP",
+      "exitType": "EXIT_STAIRS",
+      "toFloorBank": null
+    },
+    {
+      "map": "MAP_A",
+      "x": 19,
+      "y": 5,
+      "toMap": "MAP_A",
+      "toX": 19,
+      "toY": 8,
+      "heading": "DOWN",
+      "exitType": "EXIT_STAIRS",
+      "toFloorBank": null
+    },
+    {
+      "map": "MAP_A",
+      "x": 28,
+      "y": 19,
+      "toMap": "MAP_A",
+      "toX": 12,
+      "toY": 30,
+      "heading": "UP",
+      "exitType": "EXIT_STAIRS",
+      "toFloorBank": "&bank_floor5"
+    }
+  ],
+  "signs": [],
+  "levers": [
+    {
+      "id": "LEVER_1",
+      "map": "MAP_A",
+      "x": 1,
+      "y": 17,
+      "oneShot": "false",
+      "stuck": "false",
+      "onPull": "on_pull"
+    },
+    {
+      "id": "LEVER_2",
+      "map": "MAP_A",
+      "x": 10,
+      "y": 16,
+      "oneShot": "false",
+      "stuck": "false",
+      "onPull": "on_pull"
+    },
+    {
+      "id": "LEVER_3",
+      "map": "MAP_A",
+      "x": 19,
+      "y": 17,
+      "oneShot": "false",
+      "stuck": "false",
+      "onPull": "on_pull"
+    }
+  ],
+  "doors": [
+    {
+      "id": "DOOR_1",
+      "map": "MAP_A",
+      "x": 28,
+      "y": 27,
+      "type": "DOOR_NORMAL",
+      "magicKeyUnlock": "false",
+      "startsOpen": "false"
+    },
+    {
+      "id": "DOOR_2",
+      "map": "MAP_A",
+      "x": 28,
+      "y": 19,
+      "type": "DOOR_NEXT_LEVEL",
+      "magicKeyUnlock": "false",
+      "startsOpen": "false"
+    },
+    {
+      "id": "DOOR_3",
+      "map": "MAP_A",
+      "x": 1,
+      "y": 8,
+      "type": "DOOR_NORMAL",
+      "magicKeyUnlock": "false",
+      "startsOpen": "false"
+    },
+    {
+      "id": "DOOR_4",
+      "map": "MAP_A",
+      "x": 19,
+      "y": 8,
+      "type": "DOOR_NORMAL",
+      "magicKeyUnlock": "false",
+      "startsOpen": "false"
+    }
+  ],
+  "sconces": [
+    {
+      "id": "SCONCE_1",
+      "map": "MAP_A",
+      "x": 2,
+      "y": 9,
+      "startsLit": "false",
+      "flameColor": "FLAME_NONE",
+      "onLit": "on_lit"
+    },
+    {
+      "id": "SCONCE_2",
+      "map": "MAP_A",
+      "x": 4,
+      "y": 9,
+      "startsLit": "false",
+      "flameColor": "FLAME_NONE",
+      "onLit": "on_lit"
+    },
+    {
+      "id": "SCONCE_3",
+      "map": "MAP_A",
+      "x": 9,
+      "y": 9,
+      "startsLit": "false",
+      "flameColor": "FLAME_NONE",
+      "onLit": "on_lit"
+    },
+    {
+      "id": "SCONCE_4",
+      "map": "MAP_A",
+      "x": 10,
+      "y": 9,
+      "startsLit": "false",
+      "flameColor": "FLAME_NONE",
+      "onLit": "on_lit"
+    },
+    {
+      "id": "SCONCE_5",
+      "map": "MAP_A",
+      "x": 17,
+      "y": 9,
+      "startsLit": "false",
+      "flameColor": "FLAME_NONE",
+      "onLit": "on_lit"
+    },
+    {
+      "id": "SCONCE_6",
+      "map": "MAP_A",
+      "x": 18,
+      "y": 9,
+      "startsLit": "false",
+      "flameColor": "FLAME_NONE",
+      "onLit": "on_lit"
+    },
+    {
+      "id": "SCONCE_STATIC",
+      "map": "MAP_A",
+      "x": 23,
+      "y": 27,
+      "startsLit": "true",
+      "flameColor": "FLAME_BLUE",
+      "onLit": null
+    },
+    {
+      "id": "SCONCE_STATIC",
+      "map": "MAP_A",
+      "x": 24,
+      "y": 27,
+      "startsLit": "true",
+      "flameColor": "FLAME_GREEN",
+      "onLit": null
+    },
+    {
+      "id": "SCONCE_STATIC",
+      "map": "MAP_A",
+      "x": 25,
+      "y": 27,
+      "startsLit": "true",
+      "flameColor": "FLAME_RED",
+      "onLit": null
+    },
+    {
+      "id": "SCONCE_STATIC",
+      "map": "MAP_A",
+      "x": 1,
+      "y": 2,
+      "startsLit": "true",
+      "flameColor": "FLAME_RED",
+      "onLit": null
+    },
+    {
+      "id": "SCONCE_STATIC",
+      "map": "MAP_A",
+      "x": 19,
+      "y": 2,
+      "startsLit": "true",
+      "flameColor": "FLAME_RED",
+      "onLit": null
+    },
+    {
+      "id": "SCONCE_STATIC",
+      "map": "MAP_A",
+      "x": 27,
+      "y": 19,
+      "startsLit": "true",
+      "flameColor": "FLAME_RED",
+      "onLit": null
+    },
+    {
+      "id": "SCONCE_STATIC",
+      "map": "MAP_A",
+      "x": 29,
+      "y": 19,
+      "startsLit": "true",
+      "flameColor": "FLAME_RED",
+      "onLit": null
+    }
+  ],
+  "npcs": [
+    {
+      "id": "NPC_1",
+      "map": "MAP_A",
+      "x": 28,
+      "y": 21,
+      "monsterType": "MONSTER_DISPLACER_BEAST",
+      "powerTier": "S_TIER",
+      "onAction": "on_npc_action"
+    },
+    {
+      "id": "NPC_2",
+      "map": "MAP_A",
+      "x": 1,
+      "y": 3,
+      "monsterType": "MONSTER_OWLBEAR",
+      "powerTier": "A_TIER",
+      "onAction": "on_npc_action"
+    }
+  ]
+}

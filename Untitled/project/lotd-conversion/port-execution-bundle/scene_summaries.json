@@ -1,0 +1,509 @@
+[
+  {
+    "id": "F1_MAP_A_S0_0",
+    "floor": 1,
+    "mapId": "MAP_A",
+    "screenX": 0,
+    "screenY": 0,
+    "objectCount": 16,
+    "exitCount": 6,
+    "callbackCount": 3,
+    "callbacks": [
+      "chest_add_torch",
+      "on_lit",
+      "on_npc_action"
+    ],
+    "hasCrossFloorExit": true
+  },
+  {
+    "id": "F1_MAP_A_S0_1",
+    "floor": 1,
+    "mapId": "MAP_A",
+    "screenX": 0,
+    "screenY": 1,
+    "objectCount": 5,
+    "exitCount": 4,
+    "callbackCount": 1,
+    "callbacks": [
+      "on_lit"
+    ],
+    "hasCrossFloorExit": false
+  },
+  {
+    "id": "F1_MAP_A_S1_0",
+    "floor": 1,
+    "mapId": "MAP_A",
+    "screenX": 1,
+    "screenY": 0,
+    "objectCount": 3,
+    "exitCount": 0,
+    "callbackCount": 1,
+    "callbacks": [
+      "chest_add_magic_key"
+    ],
+    "hasCrossFloorExit": false
+  },
+  {
+    "id": "F1_MAP_A_S1_1",
+    "floor": 1,
+    "mapId": "MAP_A",
+    "screenX": 1,
+    "screenY": 1,
+    "objectCount": 2,
+    "exitCount": 1,
+    "callbackCount": 0,
+    "callbacks": [],
+    "hasCrossFloorExit": false
+  },
+  {
+    "id": "F2_MAP_A_S0_0",
+    "floor": 2,
+    "mapId": "MAP_A",
+    "screenX": 0,
+    "screenY": 0,
+    "objectCount": 15,
+    "exitCount": 8,
+    "callbackCount": 1,
+    "callbacks": [
+      "on_npc_action"
+    ],
+    "hasCrossFloorExit": true
+  },
+  {
+    "id": "F2_MAP_A_S0_1",
+    "floor": 2,
+    "mapId": "MAP_A",
+    "screenX": 0,
+    "screenY": 1,
+    "objectCount": 6,
+    "exitCount": 2,
+    "callbackCount": 1,
+    "callbacks": [
+      "on_pulled"
+    ],
+    "hasCrossFloorExit": false
+  },
+  {
+    "id": "F2_MAP_A_S1_0",
+    "floor": 2,
+    "mapId": "MAP_A",
+    "screenX": 1,
+    "screenY": 0,
+    "objectCount": 0,
+    "exitCount": 0,
+    "callbackCount": 0,
+    "callbacks": [],
+    "hasCrossFloorExit": false
+  },
+  {
+    "id": "F2_MAP_A_S1_1",
+    "floor": 2,
+    "mapId": "MAP_A",
+    "screenX": 1,
+    "screenY": 1,
+    "objectCount": 0,
+    "exitCount": 0,
+    "callbackCount": 0,
+    "callbacks": [],
+    "hasCrossFloorExit": false
+  },
+  {
+    "id": "F2_MAP_B_S0_0",
+    "floor": 2,
+    "mapId": "MAP_B",
+    "screenX": 0,
+    "screenY": 0,
+    "objectCount": 11,
+    "exitCount": 4,
+    "callbackCount": 1,
+    "callbacks": [
+      "on_pulled"
+    ],
+    "hasCrossFloorExit": false
+  },
+  {
+    "id": "F2_MAP_B_S1_0",
+    "floor": 2,
+    "mapId": "MAP_B",
+    "screenX": 1,
+    "screenY": 0,
+    "objectCount": 5,
+    "exitCount": 1,
+    "callbackCount": 2,
+    "callbacks": [
+      "chest_add_magic_key",
+      "on_pulled"
+    ],
+    "hasCrossFloorExit": false
+  },
+  {
+    "id": "F3_MAP_A_S0_0",
+    "floor": 3,
+    "mapId": "MAP_A",
+    "screenX": 0,
+    "screenY": 0,
+    "objectCount": 9,
+    "exitCount": 5,
+    "callbackCount": 2,
+    "callbacks": [
+      "chest_add_magic_key",
+      "on_npc_action"
+    ],
+    "hasCrossFloorExit": true
+  },
+  {
+    "id": "F3_MAP_A_S0_1",
+    "floor": 3,
+    "mapId": "MAP_A",
+    "screenX": 0,
+    "screenY": 1,
+    "objectCount": 6,
+    "exitCount": 2,
+    "callbackCount": 1,
+    "callbacks": [
+      "on_lever_pull"
+    ],
+    "hasCrossFloorExit": false
+  },
+  {
+    "id": "F3_MAP_A_S1_0",
+    "floor": 3,
+    "mapId": "MAP_A",
+    "screenX": 1,
+    "screenY": 0,
+    "objectCount": 8,
+    "exitCount": 3,
+    "callbackCount": 0,
+    "callbacks": [],
+    "hasCrossFloorExit": false
+  },
+  {
+    "id": "F3_MAP_A_S1_1",
+    "floor": 3,
+    "mapId": "MAP_A",
+    "screenX": 1,
+    "screenY": 1,
+    "objectCount": 3,
+    "exitCount": 1,
+    "callbackCount": 0,
+    "callbacks": [],
+    "hasCrossFloorExit": false
+  },
+  {
+    "id": "F4_MAP_A_S0_0",
+    "floor": 4,
+    "mapId": "MAP_A",
+    "screenX": 0,
+    "screenY": 0,
+    "objectCount": 17,
+    "exitCount": 7,
+    "callbackCount": 4,
+    "callbacks": [
+      "chest_add_magic_key",
+      "on_lit",
+      "on_npc_action",
+      "on_pull"
+    ],
+    "hasCrossFloorExit": false
+  },
+  {
+    "id": "F4_MAP_A_S0_1",
+    "floor": 4,
+    "mapId": "MAP_A",
+    "screenX": 0,
+    "screenY": 1,
+    "objectCount": 2,
+    "exitCount": 1,
+    "callbackCount": 0,
+    "callbacks": [],
+    "hasCrossFloorExit": false
+  },
+  {
+    "id": "F4_MAP_A_S1_0",
+    "floor": 4,
+    "mapId": "MAP_A",
+    "screenX": 1,
+    "screenY": 0,
+    "objectCount": 1,
+    "exitCount": 0,
+    "callbackCount": 0,
+    "callbacks": [],
+    "hasCrossFloorExit": false
+  },
+  {
+    "id": "F4_MAP_A_S1_1",
+    "floor": 4,
+    "mapId": "MAP_A",
+    "screenX": 1,
+    "screenY": 1,
+    "objectCount": 8,
+    "exitCount": 5,
+    "callbackCount": 1,
+    "callbacks": [
+      "on_npc_action"
+    ],
+    "hasCrossFloorExit": true
+  },
+  {
+    "id": "F5_MAP_A_S0_0",
+    "floor": 5,
+    "mapId": "MAP_A",
+    "screenX": 0,
+    "screenY": 0,
+    "objectCount": 12,
+    "exitCount": 1,
+    "callbackCount": 3,
+    "callbacks": [
+      "chest_add_magic_key",
+      "on_lever_pulled",
+      "on_lit"
+    ],
+    "hasCrossFloorExit": false
+  },
+  {
+    "id": "F5_MAP_A_S0_1",
+    "floor": 5,
+    "mapId": "MAP_A",
+    "screenX": 0,
+    "screenY": 1,
+    "objectCount": 9,
+    "exitCount": 1,
+    "callbackCount": 1,
+    "callbacks": [
+      "chest_add_magic_key"
+    ],
+    "hasCrossFloorExit": false
+  },
+  {
+    "id": "F5_MAP_A_S1_0",
+    "floor": 5,
+    "mapId": "MAP_A",
+    "screenX": 1,
+    "screenY": 0,
+    "objectCount": 4,
+    "exitCount": 1,
+    "callbackCount": 0,
+    "callbacks": [],
+    "hasCrossFloorExit": false
+  },
+  {
+    "id": "F5_MAP_A_S1_1",
+    "floor": 5,
+    "mapId": "MAP_A",
+    "screenX": 1,
+    "screenY": 1,
+    "objectCount": 5,
+    "exitCount": 0,
+    "callbackCount": 1,
+    "callbacks": [
+      "on_lever_pulled"
+    ],
+    "hasCrossFloorExit": false
+  },
+  {
+    "id": "F5_MAP_B_S0_0",
+    "floor": 5,
+    "mapId": "MAP_B",
+    "screenX": 0,
+    "screenY": 0,
+    "objectCount": 7,
+    "exitCount": 4,
+    "callbackCount": 1,
+    "callbacks": [
+      "on_npc_action"
+    ],
+    "hasCrossFloorExit": true
+  },
+  {
+    "id": "F5_MAP_B_S1_0",
+    "floor": 5,
+    "mapId": "MAP_B",
+    "screenX": 1,
+    "screenY": 0,
+    "objectCount": 1,
+    "exitCount": 0,
+    "callbackCount": 0,
+    "callbacks": [],
+    "hasCrossFloorExit": false
+  },
+  {
+    "id": "F6_MAP_A_S0_0",
+    "floor": 6,
+    "mapId": "MAP_A",
+    "screenX": 0,
+    "screenY": 0,
+    "objectCount": 8,
+    "exitCount": 1,
+    "callbackCount": 1,
+    "callbacks": [
+      "on_pulled"
+    ],
+    "hasCrossFloorExit": false
+  },
+  {
+    "id": "F6_MAP_A_S0_1",
+    "floor": 6,
+    "mapId": "MAP_A",
+    "screenX": 0,
+    "screenY": 1,
+    "objectCount": 8,
+    "exitCount": 6,
+    "callbackCount": 2,
+    "callbacks": [
+      "chest_add_magic_key",
+      "on_pulled"
+    ],
+    "hasCrossFloorExit": false
+  },
+  {
+    "id": "F6_MAP_A_S1_0",
+    "floor": 6,
+    "mapId": "MAP_A",
+    "screenX": 1,
+    "screenY": 0,
+    "objectCount": 7,
+    "exitCount": 2,
+    "callbackCount": 1,
+    "callbacks": [
+      "on_npc_action"
+    ],
+    "hasCrossFloorExit": false
+  },
+  {
+    "id": "F6_MAP_A_S1_1",
+    "floor": 6,
+    "mapId": "MAP_A",
+    "screenX": 1,
+    "screenY": 1,
+    "objectCount": 1,
+    "exitCount": 6,
+    "callbackCount": 1,
+    "callbacks": [
+      "chest_add_magic_key"
+    ],
+    "hasCrossFloorExit": false
+  },
+  {
+    "id": "F6_MAP_B_S0_0",
+    "floor": 6,
+    "mapId": "MAP_B",
+    "screenX": 0,
+    "screenY": 0,
+    "objectCount": 6,
+    "exitCount": 2,
+    "callbackCount": 1,
+    "callbacks": [
+      "on_npc_action"
+    ],
+    "hasCrossFloorExit": true
+  },
+  {
+    "id": "F7_MAP_A_S0_0",
+    "floor": 7,
+    "mapId": "MAP_A",
+    "screenX": 0,
+    "screenY": 0,
+    "objectCount": 22,
+    "exitCount": 2,
+    "callbackCount": 4,
+    "callbacks": [
+      "chest_add_magic_key",
+      "floor7_chest_on_open",
+      "on_lit",
+      "on_npc_action"
+    ],
+    "hasCrossFloorExit": false
+  },
+  {
+    "id": "F7_MAP_A_S0_1",
+    "floor": 7,
+    "mapId": "MAP_A",
+    "screenX": 0,
+    "screenY": 1,
+    "objectCount": 9,
+    "exitCount": 7,
+    "callbackCount": 1,
+    "callbacks": [
+      "on_pulled"
+    ],
+    "hasCrossFloorExit": false
+  },
+  {
+    "id": "F7_MAP_A_S1_0",
+    "floor": 7,
+    "mapId": "MAP_A",
+    "screenX": 1,
+    "screenY": 0,
+    "objectCount": 4,
+    "exitCount": 3,
+    "callbackCount": 1,
+    "callbacks": [
+      "on_npc_action"
+    ],
+    "hasCrossFloorExit": true
+  },
+  {
+    "id": "F7_MAP_A_S1_1",
+    "floor": 7,
+    "mapId": "MAP_A",
+    "screenX": 1,
+    "screenY": 1,
+    "objectCount": 4,
+    "exitCount": 1,
+    "callbackCount": 1,
+    "callbacks": [
+      "floor7_chest_on_open"
+    ],
+    "hasCrossFloorExit": false
+  },
+  {
+    "id": "F8_MAP_A_S0_0",
+    "floor": 8,
+    "mapId": "MAP_A",
+    "screenX": 0,
+    "screenY": 0,
+    "objectCount": 12,
+    "exitCount": 2,
+    "callbackCount": 1,
+    "callbacks": [
+      "on_npc_action"
+    ],
+    "hasCrossFloorExit": false
+  },
+  {
+    "id": "F8_MAP_A_S0_1",
+    "floor": 8,
+    "mapId": "MAP_A",
+    "screenX": 0,
+    "screenY": 1,
+    "objectCount": 8,
+    "exitCount": 0,
+    "callbackCount": 0,
+    "callbacks": [],
+    "hasCrossFloorExit": false
+  },
+  {
+    "id": "F8_MAP_A_S1_0",
+    "floor": 8,
+    "mapId": "MAP_A",
+    "screenX": 1,
+    "screenY": 0,
+    "objectCount": 3,
+    "exitCount": 0,
+    "callbackCount": 0,
+    "callbacks": [],
+    "hasCrossFloorExit": false
+  },
+  {
+    "id": "F8_MAP_A_S1_1",
+    "floor": 8,
+    "mapId": "MAP_A",
+    "screenX": 1,
+    "screenY": 1,
+    "objectCount": 0,
+    "exitCount": 0,
+    "callbackCount": 0,
+    "callbacks": [],
+    "hasCrossFloorExit": false
+  }
+]

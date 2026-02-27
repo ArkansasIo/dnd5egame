@@ -1,0 +1,15 @@
+{
+  "generatedAt": "2026-02-27T04:25:53.469Z",
+  "callbackCount": 9,
+  "files": [
+    "chest_add_magic_key.md",
+    "chest_add_torch.md",
+    "floor7_chest_on_open.md",
+    "on_lever_pull.md",
+    "on_lever_pulled.md",
+    "on_lit.md",
+    "on_npc_action.md",
+    "on_pull.md",
+    "on_pulled.md"
+  ]
+}

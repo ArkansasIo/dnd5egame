@@ -1,0 +1,35 @@
+{
+  "_resourceType": "actor",
+  "_index": 0,
+  "id": "64d68c4b-8357-43a8-ae8f-c3b051f60e7a",
+  "symbol": "actor_chest_chest_4",
+  "prefabId": "",
+  "name": "CHEST_CHEST_4",
+  "x": 6,
+  "y": 4,
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "11b5452b-187c-43a3-afb1-a1f4f74ffda2",
+  "paletteId": "",
+  "direction": "down",
+  "moveSpeed": 1,
+  "animSpeed": 15,
+  "isPinned": false,
+  "persistent": false,
+  "collisionGroup": "",
+  "prefabScriptOverrides": {},
+  "script": [
+    {
+      "id": "8c1a7a07-727b-4a3b-aeb8-0dcb3edb6f22",
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": "str_chest_item_3potions"
+      }
+    }
+  ],
+  "startScript": [],
+  "updateScript": [],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": []
+}

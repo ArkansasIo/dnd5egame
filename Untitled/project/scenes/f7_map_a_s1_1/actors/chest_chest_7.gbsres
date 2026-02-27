@@ -1,0 +1,35 @@
+{
+  "_resourceType": "actor",
+  "_index": 1,
+  "id": "18b6c4c0-f5a4-4edf-961c-c428ed5b144f",
+  "symbol": "actor_chest_chest_7",
+  "prefabId": "",
+  "name": "CHEST_CHEST_7",
+  "x": 10,
+  "y": 4,
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "11b5452b-187c-43a3-afb1-a1f4f74ffda2",
+  "paletteId": "",
+  "direction": "down",
+  "moveSpeed": 1,
+  "animSpeed": 15,
+  "isPinned": false,
+  "persistent": false,
+  "collisionGroup": "",
+  "prefabScriptOverrides": {},
+  "script": [
+    {
+      "id": "0c5c3c04-ae1d-4084-a603-4993865680f7",
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": "str_chest_item_regen_pot"
+      }
+    }
+  ],
+  "startScript": [],
+  "updateScript": [],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": []
+}

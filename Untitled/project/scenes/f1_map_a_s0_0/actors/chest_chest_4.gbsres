@@ -1,0 +1,35 @@
+{
+  "_resourceType": "actor",
+  "_index": 1,
+  "id": "6cb52a55-11bd-4cfc-b48d-f69cede29777",
+  "symbol": "actor_chest_chest_4",
+  "prefabId": "",
+  "name": "CHEST_CHEST_4",
+  "x": 2,
+  "y": 2,
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "11b5452b-187c-43a3-afb1-a1f4f74ffda2",
+  "paletteId": "",
+  "direction": "down",
+  "moveSpeed": 1,
+  "animSpeed": 15,
+  "isPinned": false,
+  "persistent": false,
+  "collisionGroup": "",
+  "prefabScriptOverrides": {},
+  "script": [
+    {
+      "id": "12c79292-6ecc-4a23-a84c-29f9bbf7835f",
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": "str_chest_item_2pots"
+      }
+    }
+  ],
+  "startScript": [],
+  "updateScript": [],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": []
+}

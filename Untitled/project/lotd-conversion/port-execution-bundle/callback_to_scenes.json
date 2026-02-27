@@ -1,0 +1,58 @@
+{
+  "chest_add_magic_key": [
+    "F1_MAP_A_S1_0",
+    "F2_MAP_B_S1_0",
+    "F3_MAP_A_S0_0",
+    "F4_MAP_A_S0_0",
+    "F5_MAP_A_S0_0",
+    "F5_MAP_A_S0_1",
+    "F6_MAP_A_S0_1",
+    "F6_MAP_A_S1_1",
+    "F7_MAP_A_S0_0"
+  ],
+  "chest_add_torch": [
+    "F1_MAP_A_S0_0"
+  ],
+  "floor7_chest_on_open": [
+    "F7_MAP_A_S0_0",
+    "F7_MAP_A_S1_1"
+  ],
+  "on_lever_pull": [
+    "F3_MAP_A_S0_1"
+  ],
+  "on_lever_pulled": [
+    "F5_MAP_A_S0_0",
+    "F5_MAP_A_S1_1"
+  ],
+  "on_lit": [
+    "F1_MAP_A_S0_0",
+    "F1_MAP_A_S0_1",
+    "F4_MAP_A_S0_0",
+    "F5_MAP_A_S0_0",
+    "F7_MAP_A_S0_0"
+  ],
+  "on_npc_action": [
+    "F1_MAP_A_S0_0",
+    "F2_MAP_A_S0_0",
+    "F3_MAP_A_S0_0",
+    "F4_MAP_A_S0_0",
+    "F4_MAP_A_S1_1",
+    "F5_MAP_B_S0_0",
+    "F6_MAP_A_S1_0",
+    "F6_MAP_B_S0_0",
+    "F7_MAP_A_S0_0",
+    "F7_MAP_A_S1_0",
+    "F8_MAP_A_S0_0"
+  ],
+  "on_pull": [
+    "F4_MAP_A_S0_0"
+  ],
+  "on_pulled": [
+    "F2_MAP_A_S0_1",
+    "F2_MAP_B_S0_0",
+    "F2_MAP_B_S1_0",
+    "F6_MAP_A_S0_0",
+    "F6_MAP_A_S0_1",
+    "F7_MAP_A_S0_1"
+  ]
+}

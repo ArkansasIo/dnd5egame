@@ -1,0 +1,27 @@
+{
+  "_resourceType": "trigger",
+  "_index": 1,
+  "id": "3dcbc684-406b-45c3-aad4-c919a44165dd",
+  "symbol": "trigger_edge_down_f6_map_a_s0_1",
+  "prefabId": "",
+  "name": "EDGE_DOWN_F6_MAP_A_S0_1",
+  "x": 0,
+  "y": 17,
+  "width": 20,
+  "height": 1,
+  "prefabScriptOverrides": {},
+  "script": [
+    {
+      "id": "19975ec3-2311-470e-b83c-a57c8000113e",
+      "command": "EVENT_SWITCH_SCENE",
+      "args": {
+        "sceneId": "32bbf541-3ad7-47e2-838b-d7dfb7fff3b9",
+        "x": 10,
+        "y": 1,
+        "direction": "",
+        "fadeSpeed": "2"
+      }
+    }
+  ],
+  "leaveScript": []
+}

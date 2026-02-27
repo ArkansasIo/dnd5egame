@@ -1,0 +1,35 @@
+{
+  "_resourceType": "actor",
+  "_index": 2,
+  "id": "1592766f-e472-4c32-a4f7-228cb37daa13",
+  "symbol": "actor_lever_lever_3",
+  "prefabId": "",
+  "name": "LEVER_LEVER_3",
+  "x": 7,
+  "y": 2,
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "11b5452b-187c-43a3-afb1-a1f4f74ffda2",
+  "paletteId": "",
+  "direction": "down",
+  "moveSpeed": 1,
+  "animSpeed": 15,
+  "isPinned": false,
+  "persistent": false,
+  "collisionGroup": "",
+  "prefabScriptOverrides": {},
+  "script": [
+    {
+      "id": "39b79b00-cf9a-4165-b87e-7bf1d2fe90f7",
+      "command": "EVENT_COMMENT",
+      "args": {
+        "text": "TODO callback: on_lever_pulled"
+      }
+    }
+  ],
+  "startScript": [],
+  "updateScript": [],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": []
+}

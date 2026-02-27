@@ -1,0 +1,35 @@
+{
+  "_resourceType": "actor",
+  "_index": 2,
+  "id": "465c5a0a-8f59-4b26-9cb5-762ad88465a5",
+  "symbol": "actor_sign_4_2",
+  "prefabId": "",
+  "name": "SIGN_4_2",
+  "x": 4,
+  "y": 2,
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "11b5452b-187c-43a3-afb1-a1f4f74ffda2",
+  "paletteId": "",
+  "direction": "down",
+  "moveSpeed": 1,
+  "animSpeed": 15,
+  "isPinned": false,
+  "persistent": false,
+  "collisionGroup": "",
+  "prefabScriptOverrides": {},
+  "script": [
+    {
+      "id": "4cde22fe-ac80-4f7a-a68e-f4ef3033b88f",
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": "str_floor1_sign_monster_no_fire"
+      }
+    }
+  ],
+  "startScript": [],
+  "updateScript": [],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": []
+}

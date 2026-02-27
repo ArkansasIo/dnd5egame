@@ -1,0 +1,27 @@
+{
+  "_resourceType": "trigger",
+  "_index": 1,
+  "id": "6bf97735-e6fd-4b73-a6e6-8eafbed8f763",
+  "symbol": "trigger_edge_up_f6_map_a_s0_0",
+  "prefabId": "",
+  "name": "EDGE_UP_F6_MAP_A_S0_0",
+  "x": 0,
+  "y": 0,
+  "width": 20,
+  "height": 1,
+  "prefabScriptOverrides": {},
+  "script": [
+    {
+      "id": "f286c6a0-d5f6-4fb2-a8e1-c95c78dda3f0",
+      "command": "EVENT_SWITCH_SCENE",
+      "args": {
+        "sceneId": "4bfc13d9-bbf3-48cc-b361-9ad408fc9e43",
+        "x": 10,
+        "y": 16,
+        "direction": "",
+        "fadeSpeed": "2"
+      }
+    }
+  ],
+  "leaveScript": []
+}

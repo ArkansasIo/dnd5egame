@@ -1,0 +1,16 @@
+{
+  "generatedAt": "2026-02-27T04:18:18.045Z",
+  "sceneCount": 11,
+  "triggerCount": 89,
+  "variableCount": 221,
+  "callbackCount": 9,
+  "files": [
+    "scenes.stub.json",
+    "scenes/*.json",
+    "transitions.stub.json",
+    "variables.stub.json",
+    "custom_logic_map.json",
+    "callback_references.json",
+    "APPLY_GUIDE.md"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "_resourceType": "actor",
+  "_index": 0,
+  "id": "629845f2-991a-4df7-9810-637f6aefee66",
+  "symbol": "actor_door_door_2",
+  "prefabId": "",
+  "name": "DOOR_DOOR_2",
+  "x": 6,
+  "y": 14,
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "11b5452b-187c-43a3-afb1-a1f4f74ffda2",
+  "paletteId": "",
+  "direction": "down",
+  "moveSpeed": 1,
+  "animSpeed": 15,
+  "isPinned": false,
+  "persistent": false,
+  "collisionGroup": "",
+  "prefabScriptOverrides": {},
+  "script": [
+    {
+      "id": "9f1de771-8e8d-4c05-8636-430dd94826bc",
+      "command": "EVENT_COMMENT",
+      "args": {
+        "text": "Door type: DOOR_STAIRS_DOWN"
+      }
+    }
+  ],
+  "startScript": [],
+  "updateScript": [],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": []
+}

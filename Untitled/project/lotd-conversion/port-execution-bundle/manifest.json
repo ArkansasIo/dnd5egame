@@ -1,0 +1,11 @@
+{
+  "generatedAt": "2026-02-27T04:25:20.503Z",
+  "files": [
+    "execution_plan.json",
+    "scene_summaries.json",
+    "scene_build_sheet.csv",
+    "callback_to_scenes.json",
+    "unresolved_transitions.json",
+    "PORT_EXECUTION_SUMMARY.md"
+  ]
+}

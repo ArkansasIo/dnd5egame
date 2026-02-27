@@ -1,0 +1,5194 @@
+{
+  "mapId": "MAP_B",
+  "width": 32,
+  "height": 16,
+  "sourceTilemap": "res/maps/floor2_v2_b.tilemap",
+  "cells": [
+    [
+      {
+        "x": 0,
+        "y": 0,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 1,
+        "y": 0,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 2,
+        "y": 0,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 3,
+        "y": 0,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 4,
+        "y": 0,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 5,
+        "y": 0,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 6,
+        "y": 0,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 7,
+        "y": 0,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 8,
+        "y": 0,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 9,
+        "y": 0,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 10,
+        "y": 0,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 11,
+        "y": 0,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 12,
+        "y": 0,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 13,
+        "y": 0,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 14,
+        "y": 0,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 15,
+        "y": 0,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 16,
+        "y": 0,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 17,
+        "y": 0,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 18,
+        "y": 0,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 19,
+        "y": 0,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 20,
+        "y": 0,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 21,
+        "y": 0,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 22,
+        "y": 0,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 23,
+        "y": 0,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 24,
+        "y": 0,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 25,
+        "y": 0,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 26,
+        "y": 0,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 27,
+        "y": 0,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 28,
+        "y": 0,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 29,
+        "y": 0,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 30,
+        "y": 0,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 31,
+        "y": 0,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      }
+    ],
+    [
+      {
+        "x": 0,
+        "y": 1,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 1,
+        "y": 1,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 2,
+        "y": 1,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 3,
+        "y": 1,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 4,
+        "y": 1,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 5,
+        "y": 1,
+        "tileIndex": 20,
+        "tileBase": 72,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 6,
+        "y": 1,
+        "tileIndex": 35,
+        "tileBase": 134,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 7,
+        "y": 1,
+        "tileIndex": 20,
+        "tileBase": 72,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 8,
+        "y": 1,
+        "tileIndex": 17,
+        "tileBase": 66,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 9,
+        "y": 1,
+        "tileIndex": 17,
+        "tileBase": 66,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 10,
+        "y": 1,
+        "tileIndex": 17,
+        "tileBase": 66,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 11,
+        "y": 1,
+        "tileIndex": 17,
+        "tileBase": 66,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 12,
+        "y": 1,
+        "tileIndex": 17,
+        "tileBase": 66,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 13,
+        "y": 1,
+        "tileIndex": 17,
+        "tileBase": 66,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 14,
+        "y": 1,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 15,
+        "y": 1,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 16,
+        "y": 1,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 17,
+        "y": 1,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 18,
+        "y": 1,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 19,
+        "y": 1,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 20,
+        "y": 1,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 21,
+        "y": 1,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 22,
+        "y": 1,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 23,
+        "y": 1,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 24,
+        "y": 1,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 25,
+        "y": 1,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 26,
+        "y": 1,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 27,
+        "y": 1,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 28,
+        "y": 1,
+        "tileIndex": 16,
+        "tileBase": 64,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 29,
+        "y": 1,
+        "tileIndex": 20,
+        "tileBase": 72,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 30,
+        "y": 1,
+        "tileIndex": 16,
+        "tileBase": 64,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 31,
+        "y": 1,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      }
+    ],
+    [
+      {
+        "x": 0,
+        "y": 2,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 1,
+        "y": 2,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 2,
+        "y": 2,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 3,
+        "y": 2,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 4,
+        "y": 2,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 5,
+        "y": 2,
+        "tileIndex": 18,
+        "tileBase": 68,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 6,
+        "y": 2,
+        "tileIndex": 26,
+        "tileBase": 100,
+        "mapAttr": 2,
+        "mapAttrName": "MAP_EXIT",
+        "cgbAttr": 0
+      },
+      {
+        "x": 7,
+        "y": 2,
+        "tileIndex": 18,
+        "tileBase": 68,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 8,
+        "y": 2,
+        "tileIndex": 17,
+        "tileBase": 66,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 9,
+        "y": 2,
+        "tileIndex": 18,
+        "tileBase": 68,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 10,
+        "y": 2,
+        "tileIndex": 20,
+        "tileBase": 72,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 11,
+        "y": 2,
+        "tileIndex": 18,
+        "tileBase": 68,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 12,
+        "y": 2,
+        "tileIndex": 17,
+        "tileBase": 66,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 13,
+        "y": 2,
+        "tileIndex": 18,
+        "tileBase": 68,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 14,
+        "y": 2,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 15,
+        "y": 2,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 16,
+        "y": 2,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 17,
+        "y": 2,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 18,
+        "y": 2,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 19,
+        "y": 2,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 20,
+        "y": 2,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 21,
+        "y": 2,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 22,
+        "y": 2,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 1,
+        "mapAttrName": "MAP_GROUND",
+        "cgbAttr": 128
+      },
+      {
+        "x": 23,
+        "y": 2,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 1,
+        "mapAttrName": "MAP_GROUND",
+        "cgbAttr": 128
+      },
+      {
+        "x": 24,
+        "y": 2,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 1,
+        "mapAttrName": "MAP_GROUND",
+        "cgbAttr": 128
+      },
+      {
+        "x": 25,
+        "y": 2,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 1,
+        "mapAttrName": "MAP_GROUND",
+        "cgbAttr": 128
+      },
+      {
+        "x": 26,
+        "y": 2,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 1,
+        "mapAttrName": "MAP_GROUND",
+        "cgbAttr": 128
+      },
+      {
+        "x": 27,
+        "y": 2,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 1,
+        "mapAttrName": "MAP_GROUND",
+        "cgbAttr": 128
+      },
+      {
+        "x": 28,
+        "y": 2,
+        "tileIndex": 4,
+        "tileBase": 8,
+        "mapAttr": 1,
+        "mapAttrName": "MAP_GROUND",
+        "cgbAttr": 1
+      },
+      {
+        "x": 29,
+        "y": 2,
+        "tileIndex": 4,
+        "tileBase": 8,
+        "mapAttr": 1,
+        "mapAttrName": "MAP_GROUND",
+        "cgbAttr": 1
+      },
+      {
+        "x": 30,
+        "y": 2,
+        "tileIndex": 4,
+        "tileBase": 8,
+        "mapAttr": 1,
+        "mapAttrName": "MAP_GROUND",
+        "cgbAttr": 1
+      },
+      {
+        "x": 31,
+        "y": 2,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      }
+    ],
+    [
+      {
+        "x": 0,
+        "y": 3,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 1,
+        "y": 3,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 2,
+        "y": 3,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 3,
+        "y": 3,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 4,
+        "y": 3,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 5,
+        "y": 3,
+        "tileIndex": 4,
+        "tileBase": 8,
+        "mapAttr": 1,
+        "mapAttrName": "MAP_GROUND",
+        "cgbAttr": 1
+      },
+      {
+        "x": 6,
+        "y": 3,
+        "tileIndex": 4,
+        "tileBase": 8,
+        "mapAttr": 1,
+        "mapAttrName": "MAP_GROUND",
+        "cgbAttr": 1
+      },
+      {
+        "x": 7,
+        "y": 3,
+        "tileIndex": 3,
+        "tileBase": 6,
+        "mapAttr": 1,
+        "mapAttrName": "MAP_GROUND",
+        "cgbAttr": 1
+      },
+      {
+        "x": 8,
+        "y": 3,
+        "tileIndex": 4,
+        "tileBase": 8,
+        "mapAttr": 1,
+        "mapAttrName": "MAP_GROUND",
+        "cgbAttr": 1
+      },
+      {
+        "x": 9,
+        "y": 3,
+        "tileIndex": 3,
+        "tileBase": 6,
+        "mapAttr": 1,
+        "mapAttrName": "MAP_GROUND",
+        "cgbAttr": 1
+      },
+      {
+        "x": 10,
+        "y": 3,
+        "tileIndex": 4,
+        "tileBase": 8,
+        "mapAttr": 1,
+        "mapAttrName": "MAP_GROUND",
+        "cgbAttr": 1
+      },
+      {
+        "x": 11,
+        "y": 3,
+        "tileIndex": 3,
+        "tileBase": 6,
+        "mapAttr": 1,
+        "mapAttrName": "MAP_GROUND",
+        "cgbAttr": 1
+      },
+      {
+        "x": 12,
+        "y": 3,
+        "tileIndex": 4,
+        "tileBase": 8,
+        "mapAttr": 1,
+        "mapAttrName": "MAP_GROUND",
+        "cgbAttr": 1
+      },
+      {
+        "x": 13,
+        "y": 3,
+        "tileIndex": 3,
+        "tileBase": 6,
+        "mapAttr": 1,
+        "mapAttrName": "MAP_GROUND",
+        "cgbAttr": 1
+      },
+      {
+        "x": 14,
+        "y": 3,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 15,
+        "y": 3,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 16,
+        "y": 3,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 17,
+        "y": 3,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 18,
+        "y": 3,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 19,
+        "y": 3,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 20,
+        "y": 3,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 21,
+        "y": 3,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 22,
+        "y": 3,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 1,
+        "mapAttrName": "MAP_GROUND",
+        "cgbAttr": 128
+      },
+      {
+        "x": 23,
+        "y": 3,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 24,
+        "y": 3,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 25,
+        "y": 3,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 26,
+        "y": 3,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 27,
+        "y": 3,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 28,
+        "y": 3,
+        "tileIndex": 2,
+        "tileBase": 4,
+        "mapAttr": 1,
+        "mapAttrName": "MAP_GROUND",
+        "cgbAttr": 1
+      },
+      {
+        "x": 29,
+        "y": 3,
+        "tileIndex": 13,
+        "tileBase": 42,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 2
+      },
+      {
+        "x": 30,
+        "y": 3,
+        "tileIndex": 2,
+        "tileBase": 4,
+        "mapAttr": 1,
+        "mapAttrName": "MAP_GROUND",
+        "cgbAttr": 1
+      },
+      {
+        "x": 31,
+        "y": 3,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      }
+    ],
+    [
+      {
+        "x": 0,
+        "y": 4,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 1,
+        "y": 4,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 2,
+        "y": 4,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 3,
+        "y": 4,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 4,
+        "y": 4,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 5,
+        "y": 4,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 6,
+        "y": 4,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 7,
+        "y": 4,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 1,
+        "mapAttrName": "MAP_GROUND",
+        "cgbAttr": 128
+      },
+      {
+        "x": 8,
+        "y": 4,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 9,
+        "y": 4,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 10,
+        "y": 4,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 11,
+        "y": 4,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 12,
+        "y": 4,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 13,
+        "y": 4,
+        "tileIndex": 1,
+        "tileBase": 2,
+        "mapAttr": 1,
+        "mapAttrName": "MAP_GROUND",
+        "cgbAttr": 1
+      },
+      {
+        "x": 14,
+        "y": 4,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 15,
+        "y": 4,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 16,
+        "y": 4,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 17,
+        "y": 4,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 18,
+        "y": 4,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 19,
+        "y": 4,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 20,
+        "y": 4,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 21,
+        "y": 4,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 22,
+        "y": 4,
+        "tileIndex": 16,
+        "tileBase": 64,
+        "mapAttr": 1,
+        "mapAttrName": "MAP_GROUND",
+        "cgbAttr": 128
+      },
+      {
+        "x": 23,
+        "y": 4,
+        "tileIndex": 17,
+        "tileBase": 66,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 24,
+        "y": 4,
+        "tileIndex": 17,
+        "tileBase": 66,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 25,
+        "y": 4,
+        "tileIndex": 17,
+        "tileBase": 66,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 26,
+        "y": 4,
+        "tileIndex": 16,
+        "tileBase": 64,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 27,
+        "y": 4,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 28,
+        "y": 4,
+        "tileIndex": 2,
+        "tileBase": 4,
+        "mapAttr": 1,
+        "mapAttrName": "MAP_GROUND",
+        "cgbAttr": 1
+      },
+      {
+        "x": 29,
+        "y": 4,
+        "tileIndex": 1,
+        "tileBase": 2,
+        "mapAttr": 1,
+        "mapAttrName": "MAP_GROUND",
+        "cgbAttr": 1
+      },
+      {
+        "x": 30,
+        "y": 4,
+        "tileIndex": 2,
+        "tileBase": 4,
+        "mapAttr": 1,
+        "mapAttrName": "MAP_GROUND",
+        "cgbAttr": 1
+      },
+      {
+        "x": 31,
+        "y": 4,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      }
+    ],
+    [
+      {
+        "x": 0,
+        "y": 5,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 1,
+        "y": 5,
+        "tileIndex": 18,
+        "tileBase": 68,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 2,
+        "y": 5,
+        "tileIndex": 20,
+        "tileBase": 72,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 3,
+        "y": 5,
+        "tileIndex": 18,
+        "tileBase": 68,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 4,
+        "y": 5,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 5,
+        "y": 5,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 6,
+        "y": 5,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 7,
+        "y": 5,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 1,
+        "mapAttrName": "MAP_GROUND",
+        "cgbAttr": 128
+      },
+      {
+        "x": 8,
+        "y": 5,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 9,
+        "y": 5,
+        "tileIndex": 18,
+        "tileBase": 68,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 10,
+        "y": 5,
+        "tileIndex": 20,
+        "tileBase": 72,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 11,
+        "y": 5,
+        "tileIndex": 18,
+        "tileBase": 68,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 12,
+        "y": 5,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 13,
+        "y": 5,
+        "tileIndex": 2,
+        "tileBase": 4,
+        "mapAttr": 1,
+        "mapAttrName": "MAP_GROUND",
+        "cgbAttr": 1
+      },
+      {
+        "x": 14,
+        "y": 5,
+        "tileIndex": 17,
+        "tileBase": 66,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 15,
+        "y": 5,
+        "tileIndex": 18,
+        "tileBase": 68,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 16,
+        "y": 5,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 17,
+        "y": 5,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 18,
+        "y": 5,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 19,
+        "y": 5,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 20,
+        "y": 5,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 21,
+        "y": 5,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 22,
+        "y": 5,
+        "tileIndex": 4,
+        "tileBase": 8,
+        "mapAttr": 1,
+        "mapAttrName": "MAP_GROUND",
+        "cgbAttr": 1
+      },
+      {
+        "x": 23,
+        "y": 5,
+        "tileIndex": 29,
+        "tileBase": 106,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 2
+      },
+      {
+        "x": 24,
+        "y": 5,
+        "tileIndex": 39,
+        "tileBase": 142,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 3
+      },
+      {
+        "x": 25,
+        "y": 5,
+        "tileIndex": 29,
+        "tileBase": 106,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 2
+      },
+      {
+        "x": 26,
+        "y": 5,
+        "tileIndex": 4,
+        "tileBase": 8,
+        "mapAttr": 1,
+        "mapAttrName": "MAP_GROUND",
+        "cgbAttr": 1
+      },
+      {
+        "x": 27,
+        "y": 5,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 28,
+        "y": 5,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 29,
+        "y": 5,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 30,
+        "y": 5,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 31,
+        "y": 5,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      }
+    ],
+    [
+      {
+        "x": 0,
+        "y": 6,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 1,
+        "y": 6,
+        "tileIndex": 4,
+        "tileBase": 8,
+        "mapAttr": 1,
+        "mapAttrName": "MAP_GROUND",
+        "cgbAttr": 1
+      },
+      {
+        "x": 2,
+        "y": 6,
+        "tileIndex": 39,
+        "tileBase": 142,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 3
+      },
+      {
+        "x": 3,
+        "y": 6,
+        "tileIndex": 4,
+        "tileBase": 8,
+        "mapAttr": 1,
+        "mapAttrName": "MAP_GROUND",
+        "cgbAttr": 1
+      },
+      {
+        "x": 4,
+        "y": 6,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 5,
+        "y": 6,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 6,
+        "y": 6,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 7,
+        "y": 6,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 1,
+        "mapAttrName": "MAP_GROUND",
+        "cgbAttr": 128
+      },
+      {
+        "x": 8,
+        "y": 6,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 9,
+        "y": 6,
+        "tileIndex": 4,
+        "tileBase": 8,
+        "mapAttr": 1,
+        "mapAttrName": "MAP_GROUND",
+        "cgbAttr": 1
+      },
+      {
+        "x": 10,
+        "y": 6,
+        "tileIndex": 39,
+        "tileBase": 142,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 3
+      },
+      {
+        "x": 11,
+        "y": 6,
+        "tileIndex": 4,
+        "tileBase": 8,
+        "mapAttr": 1,
+        "mapAttrName": "MAP_GROUND",
+        "cgbAttr": 1
+      },
+      {
+        "x": 12,
+        "y": 6,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 13,
+        "y": 6,
+        "tileIndex": 1,
+        "tileBase": 2,
+        "mapAttr": 1,
+        "mapAttrName": "MAP_GROUND",
+        "cgbAttr": 1
+      },
+      {
+        "x": 14,
+        "y": 6,
+        "tileIndex": 4,
+        "tileBase": 8,
+        "mapAttr": 1,
+        "mapAttrName": "MAP_GROUND",
+        "cgbAttr": 1
+      },
+      {
+        "x": 15,
+        "y": 6,
+        "tileIndex": 4,
+        "tileBase": 8,
+        "mapAttr": 1,
+        "mapAttrName": "MAP_GROUND",
+        "cgbAttr": 1
+      },
+      {
+        "x": 16,
+        "y": 6,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 17,
+        "y": 6,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 18,
+        "y": 6,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 19,
+        "y": 6,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 20,
+        "y": 6,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 21,
+        "y": 6,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 22,
+        "y": 6,
+        "tileIndex": 1,
+        "tileBase": 2,
+        "mapAttr": 1,
+        "mapAttrName": "MAP_GROUND",
+        "cgbAttr": 1
+      },
+      {
+        "x": 23,
+        "y": 6,
+        "tileIndex": 2,
+        "tileBase": 4,
+        "mapAttr": 1,
+        "mapAttrName": "MAP_GROUND",
+        "cgbAttr": 1
+      },
+      {
+        "x": 24,
+        "y": 6,
+        "tileIndex": 1,
+        "tileBase": 2,
+        "mapAttr": 1,
+        "mapAttrName": "MAP_GROUND",
+        "cgbAttr": 1
+      },
+      {
+        "x": 25,
+        "y": 6,
+        "tileIndex": 2,
+        "tileBase": 4,
+        "mapAttr": 1,
+        "mapAttrName": "MAP_GROUND",
+        "cgbAttr": 1
+      },
+      {
+        "x": 26,
+        "y": 6,
+        "tileIndex": 1,
+        "tileBase": 2,
+        "mapAttr": 1,
+        "mapAttrName": "MAP_GROUND",
+        "cgbAttr": 1
+      },
+      {
+        "x": 27,
+        "y": 6,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 28,
+        "y": 6,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 29,
+        "y": 6,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 30,
+        "y": 6,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 31,
+        "y": 6,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      }
+    ],
+    [
+      {
+        "x": 0,
+        "y": 7,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 1,
+        "y": 7,
+        "tileIndex": 2,
+        "tileBase": 4,
+        "mapAttr": 1,
+        "mapAttrName": "MAP_GROUND",
+        "cgbAttr": 1
+      },
+      {
+        "x": 2,
+        "y": 7,
+        "tileIndex": 1,
+        "tileBase": 2,
+        "mapAttr": 1,
+        "mapAttrName": "MAP_GROUND",
+        "cgbAttr": 1
+      },
+      {
+        "x": 3,
+        "y": 7,
+        "tileIndex": 2,
+        "tileBase": 4,
+        "mapAttr": 1,
+        "mapAttrName": "MAP_GROUND",
+        "cgbAttr": 1
+      },
+      {
+        "x": 4,
+        "y": 7,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 1,
+        "mapAttrName": "MAP_GROUND",
+        "cgbAttr": 128
+      },
+      {
+        "x": 5,
+        "y": 7,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 1,
+        "mapAttrName": "MAP_GROUND",
+        "cgbAttr": 128
+      },
+      {
+        "x": 6,
+        "y": 7,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 1,
+        "mapAttrName": "MAP_GROUND",
+        "cgbAttr": 128
+      },
+      {
+        "x": 7,
+        "y": 7,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 1,
+        "mapAttrName": "MAP_GROUND",
+        "cgbAttr": 128
+      },
+      {
+        "x": 8,
+        "y": 7,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 1,
+        "mapAttrName": "MAP_GROUND",
+        "cgbAttr": 128
+      },
+      {
+        "x": 9,
+        "y": 7,
+        "tileIndex": 2,
+        "tileBase": 4,
+        "mapAttr": 1,
+        "mapAttrName": "MAP_GROUND",
+        "cgbAttr": 1
+      },
+      {
+        "x": 10,
+        "y": 7,
+        "tileIndex": 1,
+        "tileBase": 2,
+        "mapAttr": 1,
+        "mapAttrName": "MAP_GROUND",
+        "cgbAttr": 1
+      },
+      {
+        "x": 11,
+        "y": 7,
+        "tileIndex": 2,
+        "tileBase": 4,
+        "mapAttr": 1,
+        "mapAttrName": "MAP_GROUND",
+        "cgbAttr": 1
+      },
+      {
+        "x": 12,
+        "y": 7,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 13,
+        "y": 7,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 14,
+        "y": 7,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 15,
+        "y": 7,
+        "tileIndex": 1,
+        "tileBase": 2,
+        "mapAttr": 1,
+        "mapAttrName": "MAP_GROUND",
+        "cgbAttr": 1
+      },
+      {
+        "x": 16,
+        "y": 7,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 17,
+        "y": 7,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 18,
+        "y": 7,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 19,
+        "y": 7,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 20,
+        "y": 7,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 21,
+        "y": 7,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 22,
+        "y": 7,
+        "tileIndex": 2,
+        "tileBase": 4,
+        "mapAttr": 1,
+        "mapAttrName": "MAP_GROUND",
+        "cgbAttr": 1
+      },
+      {
+        "x": 23,
+        "y": 7,
+        "tileIndex": 2,
+        "tileBase": 4,
+        "mapAttr": 1,
+        "mapAttrName": "MAP_GROUND",
+        "cgbAttr": 1
+      },
+      {
+        "x": 24,
+        "y": 7,
+        "tileIndex": 1,
+        "tileBase": 2,
+        "mapAttr": 1,
+        "mapAttrName": "MAP_GROUND",
+        "cgbAttr": 1
+      },
+      {
+        "x": 25,
+        "y": 7,
+        "tileIndex": 2,
+        "tileBase": 4,
+        "mapAttr": 1,
+        "mapAttrName": "MAP_GROUND",
+        "cgbAttr": 1
+      },
+      {
+        "x": 26,
+        "y": 7,
+        "tileIndex": 2,
+        "tileBase": 4,
+        "mapAttr": 1,
+        "mapAttrName": "MAP_GROUND",
+        "cgbAttr": 1
+      },
+      {
+        "x": 27,
+        "y": 7,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 28,
+        "y": 7,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 29,
+        "y": 7,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 30,
+        "y": 7,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 31,
+        "y": 7,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      }
+    ],
+    [
+      {
+        "x": 0,
+        "y": 8,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 1,
+        "y": 8,
+        "tileIndex": 1,
+        "tileBase": 2,
+        "mapAttr": 1,
+        "mapAttrName": "MAP_GROUND",
+        "cgbAttr": 1
+      },
+      {
+        "x": 2,
+        "y": 8,
+        "tileIndex": 2,
+        "tileBase": 4,
+        "mapAttr": 1,
+        "mapAttrName": "MAP_GROUND",
+        "cgbAttr": 1
+      },
+      {
+        "x": 3,
+        "y": 8,
+        "tileIndex": 1,
+        "tileBase": 2,
+        "mapAttr": 1,
+        "mapAttrName": "MAP_GROUND",
+        "cgbAttr": 1
+      },
+      {
+        "x": 4,
+        "y": 8,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 5,
+        "y": 8,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 6,
+        "y": 8,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 7,
+        "y": 8,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 8,
+        "y": 8,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 9,
+        "y": 8,
+        "tileIndex": 1,
+        "tileBase": 2,
+        "mapAttr": 1,
+        "mapAttrName": "MAP_GROUND",
+        "cgbAttr": 1
+      },
+      {
+        "x": 10,
+        "y": 8,
+        "tileIndex": 2,
+        "tileBase": 4,
+        "mapAttr": 1,
+        "mapAttrName": "MAP_GROUND",
+        "cgbAttr": 1
+      },
+      {
+        "x": 11,
+        "y": 8,
+        "tileIndex": 1,
+        "tileBase": 2,
+        "mapAttr": 1,
+        "mapAttrName": "MAP_GROUND",
+        "cgbAttr": 1
+      },
+      {
+        "x": 12,
+        "y": 8,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 13,
+        "y": 8,
+        "tileIndex": 20,
+        "tileBase": 72,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 14,
+        "y": 8,
+        "tileIndex": 24,
+        "tileBase": 96,
+        "mapAttr": 2,
+        "mapAttrName": "MAP_EXIT",
+        "cgbAttr": 0
+      },
+      {
+        "x": 15,
+        "y": 8,
+        "tileIndex": 2,
+        "tileBase": 4,
+        "mapAttr": 1,
+        "mapAttrName": "MAP_GROUND",
+        "cgbAttr": 1
+      },
+      {
+        "x": 16,
+        "y": 8,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 17,
+        "y": 8,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 18,
+        "y": 8,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 19,
+        "y": 8,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 20,
+        "y": 8,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 21,
+        "y": 8,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 22,
+        "y": 8,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 23,
+        "y": 8,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 24,
+        "y": 8,
+        "tileIndex": 41,
+        "tileBase": 162,
+        "mapAttr": 2,
+        "mapAttrName": "MAP_EXIT",
+        "cgbAttr": 1
+      },
+      {
+        "x": 25,
+        "y": 8,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 26,
+        "y": 8,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 27,
+        "y": 8,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 28,
+        "y": 8,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 29,
+        "y": 8,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 30,
+        "y": 8,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 31,
+        "y": 8,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      }
+    ],
+    [
+      {
+        "x": 0,
+        "y": 9,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 1,
+        "y": 9,
+        "tileIndex": 2,
+        "tileBase": 4,
+        "mapAttr": 1,
+        "mapAttrName": "MAP_GROUND",
+        "cgbAttr": 1
+      },
+      {
+        "x": 2,
+        "y": 9,
+        "tileIndex": 1,
+        "tileBase": 2,
+        "mapAttr": 1,
+        "mapAttrName": "MAP_GROUND",
+        "cgbAttr": 1
+      },
+      {
+        "x": 3,
+        "y": 9,
+        "tileIndex": 2,
+        "tileBase": 4,
+        "mapAttr": 1,
+        "mapAttrName": "MAP_GROUND",
+        "cgbAttr": 1
+      },
+      {
+        "x": 4,
+        "y": 9,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 5,
+        "y": 9,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 6,
+        "y": 9,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 7,
+        "y": 9,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 8,
+        "y": 9,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 9,
+        "y": 9,
+        "tileIndex": 2,
+        "tileBase": 4,
+        "mapAttr": 1,
+        "mapAttrName": "MAP_GROUND",
+        "cgbAttr": 1
+      },
+      {
+        "x": 10,
+        "y": 9,
+        "tileIndex": 1,
+        "tileBase": 2,
+        "mapAttr": 1,
+        "mapAttrName": "MAP_GROUND",
+        "cgbAttr": 1
+      },
+      {
+        "x": 11,
+        "y": 9,
+        "tileIndex": 2,
+        "tileBase": 4,
+        "mapAttr": 1,
+        "mapAttrName": "MAP_GROUND",
+        "cgbAttr": 1
+      },
+      {
+        "x": 12,
+        "y": 9,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 13,
+        "y": 9,
+        "tileIndex": 4,
+        "tileBase": 8,
+        "mapAttr": 1,
+        "mapAttrName": "MAP_GROUND",
+        "cgbAttr": 1
+      },
+      {
+        "x": 14,
+        "y": 9,
+        "tileIndex": 4,
+        "tileBase": 8,
+        "mapAttr": 1,
+        "mapAttrName": "MAP_GROUND",
+        "cgbAttr": 1
+      },
+      {
+        "x": 15,
+        "y": 9,
+        "tileIndex": 1,
+        "tileBase": 2,
+        "mapAttr": 1,
+        "mapAttrName": "MAP_GROUND",
+        "cgbAttr": 1
+      },
+      {
+        "x": 16,
+        "y": 9,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 17,
+        "y": 9,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 18,
+        "y": 9,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 19,
+        "y": 9,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 20,
+        "y": 9,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 21,
+        "y": 9,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 22,
+        "y": 9,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 23,
+        "y": 9,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 24,
+        "y": 9,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 25,
+        "y": 9,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 26,
+        "y": 9,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 27,
+        "y": 9,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 28,
+        "y": 9,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 29,
+        "y": 9,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 30,
+        "y": 9,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 31,
+        "y": 9,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      }
+    ],
+    [
+      {
+        "x": 0,
+        "y": 10,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 1,
+        "y": 10,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 2,
+        "y": 10,
+        "tileIndex": 1,
+        "tileBase": 2,
+        "mapAttr": 1,
+        "mapAttrName": "MAP_GROUND",
+        "cgbAttr": 1
+      },
+      {
+        "x": 3,
+        "y": 10,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 4,
+        "y": 10,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 5,
+        "y": 10,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 6,
+        "y": 10,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 7,
+        "y": 10,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 8,
+        "y": 10,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 9,
+        "y": 10,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 10,
+        "y": 10,
+        "tileIndex": 1,
+        "tileBase": 2,
+        "mapAttr": 1,
+        "mapAttrName": "MAP_GROUND",
+        "cgbAttr": 1
+      },
+      {
+        "x": 11,
+        "y": 10,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 12,
+        "y": 10,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 13,
+        "y": 10,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 14,
+        "y": 10,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 15,
+        "y": 10,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 16,
+        "y": 10,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 17,
+        "y": 10,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 18,
+        "y": 10,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 19,
+        "y": 10,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 20,
+        "y": 10,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 21,
+        "y": 10,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 22,
+        "y": 10,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 23,
+        "y": 10,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 24,
+        "y": 10,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 25,
+        "y": 10,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 26,
+        "y": 10,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 27,
+        "y": 10,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 28,
+        "y": 10,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 29,
+        "y": 10,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 30,
+        "y": 10,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 31,
+        "y": 10,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      }
+    ],
+    [
+      {
+        "x": 0,
+        "y": 11,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 1,
+        "y": 11,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 2,
+        "y": 11,
+        "tileIndex": 2,
+        "tileBase": 4,
+        "mapAttr": 1,
+        "mapAttrName": "MAP_GROUND",
+        "cgbAttr": 1
+      },
+      {
+        "x": 3,
+        "y": 11,
+        "tileIndex": 17,
+        "tileBase": 66,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 4,
+        "y": 11,
+        "tileIndex": 18,
+        "tileBase": 68,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 5,
+        "y": 11,
+        "tileIndex": 26,
+        "tileBase": 100,
+        "mapAttr": 2,
+        "mapAttrName": "MAP_EXIT",
+        "cgbAttr": 0
+      },
+      {
+        "x": 6,
+        "y": 11,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 7,
+        "y": 11,
+        "tileIndex": 26,
+        "tileBase": 100,
+        "mapAttr": 2,
+        "mapAttrName": "MAP_EXIT",
+        "cgbAttr": 0
+      },
+      {
+        "x": 8,
+        "y": 11,
+        "tileIndex": 18,
+        "tileBase": 68,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 9,
+        "y": 11,
+        "tileIndex": 17,
+        "tileBase": 66,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 10,
+        "y": 11,
+        "tileIndex": 2,
+        "tileBase": 4,
+        "mapAttr": 1,
+        "mapAttrName": "MAP_GROUND",
+        "cgbAttr": 1
+      },
+      {
+        "x": 11,
+        "y": 11,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 12,
+        "y": 11,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 13,
+        "y": 11,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 14,
+        "y": 11,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 15,
+        "y": 11,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 16,
+        "y": 11,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 17,
+        "y": 11,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 18,
+        "y": 11,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 19,
+        "y": 11,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 20,
+        "y": 11,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 21,
+        "y": 11,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 22,
+        "y": 11,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 23,
+        "y": 11,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 24,
+        "y": 11,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 25,
+        "y": 11,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 26,
+        "y": 11,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 27,
+        "y": 11,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 28,
+        "y": 11,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 29,
+        "y": 11,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 30,
+        "y": 11,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 31,
+        "y": 11,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      }
+    ],
+    [
+      {
+        "x": 0,
+        "y": 12,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 1,
+        "y": 12,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 2,
+        "y": 12,
+        "tileIndex": 1,
+        "tileBase": 2,
+        "mapAttr": 1,
+        "mapAttrName": "MAP_GROUND",
+        "cgbAttr": 1
+      },
+      {
+        "x": 3,
+        "y": 12,
+        "tileIndex": 3,
+        "tileBase": 6,
+        "mapAttr": 1,
+        "mapAttrName": "MAP_GROUND",
+        "cgbAttr": 1
+      },
+      {
+        "x": 4,
+        "y": 12,
+        "tileIndex": 3,
+        "tileBase": 6,
+        "mapAttr": 1,
+        "mapAttrName": "MAP_GROUND",
+        "cgbAttr": 1
+      },
+      {
+        "x": 5,
+        "y": 12,
+        "tileIndex": 4,
+        "tileBase": 8,
+        "mapAttr": 1,
+        "mapAttrName": "MAP_GROUND",
+        "cgbAttr": 1
+      },
+      {
+        "x": 6,
+        "y": 12,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 7,
+        "y": 12,
+        "tileIndex": 3,
+        "tileBase": 6,
+        "mapAttr": 1,
+        "mapAttrName": "MAP_GROUND",
+        "cgbAttr": 1
+      },
+      {
+        "x": 8,
+        "y": 12,
+        "tileIndex": 4,
+        "tileBase": 8,
+        "mapAttr": 1,
+        "mapAttrName": "MAP_GROUND",
+        "cgbAttr": 1
+      },
+      {
+        "x": 9,
+        "y": 12,
+        "tileIndex": 3,
+        "tileBase": 6,
+        "mapAttr": 1,
+        "mapAttrName": "MAP_GROUND",
+        "cgbAttr": 1
+      },
+      {
+        "x": 10,
+        "y": 12,
+        "tileIndex": 1,
+        "tileBase": 2,
+        "mapAttr": 1,
+        "mapAttrName": "MAP_GROUND",
+        "cgbAttr": 1
+      },
+      {
+        "x": 11,
+        "y": 12,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 12,
+        "y": 12,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 13,
+        "y": 12,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 14,
+        "y": 12,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 15,
+        "y": 12,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 16,
+        "y": 12,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 17,
+        "y": 12,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 18,
+        "y": 12,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 19,
+        "y": 12,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 20,
+        "y": 12,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 21,
+        "y": 12,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 22,
+        "y": 12,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 23,
+        "y": 12,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 24,
+        "y": 12,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 25,
+        "y": 12,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 26,
+        "y": 12,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 27,
+        "y": 12,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 28,
+        "y": 12,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 29,
+        "y": 12,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 30,
+        "y": 12,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 31,
+        "y": 12,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      }
+    ],
+    [
+      {
+        "x": 0,
+        "y": 13,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 1,
+        "y": 13,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 2,
+        "y": 13,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 3,
+        "y": 13,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 4,
+        "y": 13,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 5,
+        "y": 13,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 6,
+        "y": 13,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 7,
+        "y": 13,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 8,
+        "y": 13,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 9,
+        "y": 13,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 10,
+        "y": 13,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 11,
+        "y": 13,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 12,
+        "y": 13,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 13,
+        "y": 13,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 14,
+        "y": 13,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 15,
+        "y": 13,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 16,
+        "y": 13,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 17,
+        "y": 13,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 18,
+        "y": 13,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 19,
+        "y": 13,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 20,
+        "y": 13,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 21,
+        "y": 13,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 22,
+        "y": 13,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 23,
+        "y": 13,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 24,
+        "y": 13,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 25,
+        "y": 13,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 26,
+        "y": 13,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 27,
+        "y": 13,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 28,
+        "y": 13,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 29,
+        "y": 13,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 30,
+        "y": 13,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 31,
+        "y": 13,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      }
+    ],
+    [
+      {
+        "x": 0,
+        "y": 14,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 1,
+        "y": 14,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 2,
+        "y": 14,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 3,
+        "y": 14,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 4,
+        "y": 14,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 5,
+        "y": 14,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 6,
+        "y": 14,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 7,
+        "y": 14,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 8,
+        "y": 14,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 9,
+        "y": 14,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 10,
+        "y": 14,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 11,
+        "y": 14,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 12,
+        "y": 14,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 13,
+        "y": 14,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 14,
+        "y": 14,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 15,
+        "y": 14,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 16,
+        "y": 14,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 17,
+        "y": 14,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 18,
+        "y": 14,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 19,
+        "y": 14,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 20,
+        "y": 14,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 21,
+        "y": 14,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 22,
+        "y": 14,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 23,
+        "y": 14,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 24,
+        "y": 14,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 25,
+        "y": 14,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 26,
+        "y": 14,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 27,
+        "y": 14,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 28,
+        "y": 14,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 29,
+        "y": 14,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 30,
+        "y": 14,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 31,
+        "y": 14,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      }
+    ],
+    [
+      {
+        "x": 0,
+        "y": 15,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 1,
+        "y": 15,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 2,
+        "y": 15,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 3,
+        "y": 15,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 4,
+        "y": 15,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 5,
+        "y": 15,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 6,
+        "y": 15,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 7,
+        "y": 15,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 8,
+        "y": 15,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 9,
+        "y": 15,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 10,
+        "y": 15,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 11,
+        "y": 15,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 12,
+        "y": 15,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 13,
+        "y": 15,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 14,
+        "y": 15,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 15,
+        "y": 15,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 16,
+        "y": 15,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 17,
+        "y": 15,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 18,
+        "y": 15,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 19,
+        "y": 15,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 20,
+        "y": 15,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 21,
+        "y": 15,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 22,
+        "y": 15,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 23,
+        "y": 15,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 24,
+        "y": 15,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 25,
+        "y": 15,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 26,
+        "y": 15,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 27,
+        "y": 15,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 28,
+        "y": 15,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 29,
+        "y": 15,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 30,
+        "y": 15,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      },
+      {
+        "x": 31,
+        "y": 15,
+        "tileIndex": 0,
+        "tileBase": 0,
+        "mapAttr": 0,
+        "mapAttrName": "MAP_WALL",
+        "cgbAttr": 0
+      }
+    ]
+  ],
+  "collisions": [
+    [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1
+    ],
+    [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  ]
+}

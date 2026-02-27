@@ -1,0 +1,35 @@
+{
+  "_resourceType": "actor",
+  "_index": 5,
+  "id": "e2c4366f-094f-40da-8527-4bdda2d83dfd",
+  "symbol": "actor_npc_npc_1",
+  "prefabId": "",
+  "name": "NPC_NPC_1",
+  "x": 3,
+  "y": 3,
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "11b5452b-187c-43a3-afb1-a1f4f74ffda2",
+  "paletteId": "",
+  "direction": "down",
+  "moveSpeed": 1,
+  "animSpeed": 15,
+  "isPinned": false,
+  "persistent": false,
+  "collisionGroup": "",
+  "prefabScriptOverrides": {},
+  "script": [
+    {
+      "id": "2b0151e2-c4dd-4ec5-a724-227a322712ec",
+      "command": "EVENT_COMMENT",
+      "args": {
+        "text": "TODO callback: on_npc_action"
+      }
+    }
+  ],
+  "startScript": [],
+  "updateScript": [],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": []
+}
